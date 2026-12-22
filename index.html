@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learning-first academic support for assignments, projects, dissertations, presentations, exam preparation and writing.">
+  <meta name="theme-color" content="#0b1f33">
+  <title>Kunal GlobalEd | Academic Support. Real Progress.</title>
+  <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Kunal GlobalEd home">
+        <img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo">
+        <span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span>
+      </a>
+      <button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#approach">How it works</a>
+        <a href="#commitments">Why KGE</a>
+        <a href="#audience">Who we support</a>
+        <a class="nav-cta" href="#contact">Start a conversation <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="assets/kge-homepage-background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-glow"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge"><span></span> Learning-first academic support</div>
+          <h1>Turn complex work<br>into <em>clear progress.</em></h1>
+          <p class="hero-intro">Structured academic guidance for assignments, research, dissertations and writing—built around your brief, learning goals and deadlines.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Discuss your brief <span>↗</span></a>
+            <a class="button button-secondary" href="#services">Explore services <span>↓</span></a>
+          </div>
+          <div class="hero-trust">
+            <span><i>✓</i> Learning-first support</span>
+            <span><i>✓</i> Confidential service</span>
+            <span><i>✓</i> Personalised guidance</span>
+          </div>
+        </div>
+
+        <div class="support-panel" aria-label="KGE quick support planner">
+          <div class="panel-header">
+            <div>
+              <span>KGE / SUPPORT PLANNER</span>
+              <strong>Start with your brief</strong>
+            </div>
+            <span class="panel-live"><i></i> No account needed</span>
+          </div>
+          <div class="panel-main">
+            <div class="panel-label">TELL US WHAT YOU NEED</div>
+            <div class="panel-title">
+              <span class="panel-icon">KGE</span>
+              <div>
+                <strong>Build a clear support plan</strong>
+                <small>Choose your needs and continue on WhatsApp</small>
+              </div>
+            </div>
+            <form id="quick-enquiry" class="quick-form">
+              <label>Support needed
+                <select name="support" required>
+                  <option value="">Choose a service</option>
+                  <option>Assignments</option>
+                  <option>Projects</option>
+                  <option>Dissertations & thesis</option>
+                  <option>Presentations</option>
+                  <option>Exam preparation</option>
+                  <option>Writing & editing</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <div class="quick-row">
+                <label>Academic level
+                  <select name="level" required>
+                    <option value="">Select level</option>
+                    <option>Undergraduate</option>
+                    <option>Postgraduate</option>
+                    <option>Doctoral / Thesis</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+                <label>Deadline
+                  <input type="date" name="deadline" required>
+                </label>
+              </div>
+              <button class="quick-button" type="submit">Get a clear next step <span>↗</span></button>
+              <small>Your details stay private and are shared only through WhatsApp.</small>
+            </form>
+            <div class="quick-next">
+              <span>WHAT HAPPENS NEXT</span>
+              <div><b>01</b><p>We review your brief and goals.</p></div>
+              <div><b>02</b><p>We discuss scope, timeline and next steps.</p></div>
+            </div>
+          </div>
+          <div class="panel-footer">
+            <span><i></i> Academic integrity</span>
+            <span><i></i> Structured feedback</span>
+            <span><i></i> Student-owned work</span>
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-proof">
+        <span>KGE STANDARD</span>
+        <div><b>Brief-led</b><i>•</i><b>Learning-first</b><i>•</i><b>Confidential</b><i>•</i><b>Student-owned</b></div>
+        <p>Support shaped around your goals.</p>
+      </div>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="wrap intro-grid">
+        <div class="section-tag"><span>01</span> Who we are</div>
+        <div>
+          <p class="kicker">A partner in the student journey</p>
+          <h2>Navigate academic expectations with greater confidence.</h2>
+          <p class="intro-copy">Kunal GlobalEd helps students build stronger skills, develop clearer ideas and submit work with greater confidence. We combine practical guidance, structured feedback and learning-focused support across academic disciplines.</p>
+        </div>
+        <div class="intro-card">
+          <span>OUR FOCUS</span>
+          <strong>Clarity,<br>structure and<br>academic confidence.</strong>
+          <p>Support for students globally.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">What we do</p>
+            <h2>Support for every<br>stage of your work.</h2>
+          </div>
+          <p>Flexible guidance for different formats, subjects and levels of study—matched to your brief and learning goals.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <div class="card-top"><span>01</span><i>↗</i></div>
+            <div class="service-icon">A+</div>
+            <h3>Assignments</h3>
+            <p>Brief interpretation, planning, research guidance and editing.</p>
+            <div class="card-tags"><span>Planning</span><span>Research</span><span>Editing</span></div>
+          </article>
+          <article class="service-card">
+            <div class="card-top"><span>02</span><i>↗</i></div>
+            <div class="service-icon">P</div>
+            <h3>Projects</h3>
+            <p>Topic development, planning, structure and presentation support.</p>
+            <div class="card-tags"><span>Structure</span><span>Planning</span></div>
+          </article>
+          <article class="service-card">
+            <div class="card-top"><span>03</span><i>↗</i></div>
+            <div class="service-icon">D</div>
+            <h3>Dissertations & thesis</h3>
+            <p>Research planning, chapter feedback and academic writing guidance.</p>
+            <div class="card-tags"><span>Research</span><span>Chapters</span></div>
+          </article>
+          <article class="service-card">
+            <div class="card-top"><span>04</span><i>↗</i></div>
+            <div class="service-icon">S</div>
+            <h3>Presentations</h3>
+            <p>Storyline, slide structure, visual clarity and delivery coaching.</p>
+            <div class="card-tags"><span>Slides</span><span>Delivery</span></div>
+          </article>
+          <article class="service-card">
+            <div class="card-top"><span>05</span><i>↗</i></div>
+            <div class="service-icon">E</div>
+            <h3>Exam preparation</h3>
+            <p>Concept revision, practice questions and focused study strategies.</p>
+            <div class="card-tags"><span>Revision</span><span>Practice</span></div>
+          </article>
+          <article class="service-card">
+            <div class="card-top"><span>06</span><i>↗</i></div>
+            <div class="service-icon">W</div>
+            <h3>Writing & editing</h3>
+            <p>Clarity, grammar, flow, formatting and referencing feedback.</p>
+            <div class="card-tags"><span>Clarity</span><span>Referencing</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coverage-section">
+      <div class="wrap">
+        <div class="section-heading coverage-heading">
+          <div>
+            <p class="kicker">Full coverage</p>
+            <h2>Every format.<br>Every subject.</h2>
+          </div>
+          <p>From a focused one-page task to a full dissertation—support shaped around your brief, citation style and deadline.</p>
+        </div>
+        <div class="coverage-grid">
+          <article><span>AA</span><h3>Editing & proofreading</h3></article>
+          <article><span>HW</span><h3>Coursework & homework</h3></article>
+          <article><span>LAB</span><h3>Lab reports & experiments</h3></article>
+          <article><span>CS</span><h3>Case studies</h3></article>
+          <article><span>BR</span><h3>Business plans & reports</h3></article>
+          <article><span>CV</span><h3>CVs & personal statements</h3></article>
+          <article><span>AB</span><h3>Annotated bibliographies</h3></article>
+          <article><span>RW</span><h3>Reflective & critical writing</h3></article>
+          <article><span>MS</span><h3>Maths, stats & finance</h3></article>
+          <article><span>DA</span><h3>Excel, SPSS & R analysis</h3></article>
+          <article><span>PPT</span><h3>PowerPoint & posters</h3></article>
+          <article><span>EX</span><h3>Exam revision & tutoring</h3></article>
+          <article><span>AR</span><h3>Assignment reviews & rewrites</h3></article>
+          <article><span>TR</span><h3>Translation & summarising</h3></article>
+          <article><span>LAW</span><h3>Law & policy essays</h3></article>
+          <article><span>DV</span><h3>Data visualisation</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section subjects-section">
+      <div class="wrap subjects-grid">
+        <div>
+          <p class="kicker light">Across disciplines</p>
+          <h2>One approach.<br>Many subjects.</h2>
+          <p>Support for diverse fields and academic expectations.</p>
+          <a class="text-link" href="#contact">Discuss your subject <span>↗</span></a>
+        </div>
+        <div class="field-cloud">
+          <span>Business & Management</span><span>Computer Science</span><span>Engineering</span><span>Law</span>
+          <span>Medicine & Nursing</span><span>Psychology</span><span>Economics</span><span>Finance & Accounting</span>
+          <span>Marketing</span><span>Mathematics</span><span>Statistics</span><span>English & Literature</span>
+          <span>History</span><span>Sociology</span><span>Education</span><span>Political Science</span>
+          <span>Chemistry</span><span>Physics</span><span>Biology</span><span>Architecture</span>
+          <span>Environmental Science</span><span>Data Science</span><span>Philosophy</span><span>Media & Communications</span>
+          <span class="field-more">+ many more</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="approach">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">How it works</p>
+            <h2>Four steps.<br>Zero confusion.</h2>
+          </div>
+          <p>A simple, transparent process that turns an unclear brief into achievable next steps.</p>
+        </div>
+        <div class="process-grid">
+          <article><span>01</span><small>Start here</small><h3>Share your brief</h3><p>Send the task instructions, rubric and deadline.</p></article>
+          <article><span>02</span><small>First conversation</small><h3>Discuss your goals</h3><p>Tell us where you need clarity or feedback.</p></article>
+          <article><span>03</span><small>Clear scope</small><h3>Agree the plan</h3><p>Confirm support, timeline and pricing before work begins.</p></article>
+          <article><span>04</span><small>Practical progress</small><h3>Understand & refine</h3><p>Review, improve and strengthen your own work.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section commitments-section" id="commitments">
+      <div class="wrap commitments-grid">
+        <div class="commitments-copy">
+          <p class="kicker light">Why KGE</p>
+          <h2>Built around<br>confidence,<br>not shortcuts.</h2>
+          <p>Our role is to help students understand the work and strengthen their own academic capabilities.</p>
+          <a class="button button-primary" href="#contact">Talk to KGE <span>↗</span></a>
+        </div>
+        <div class="commitment-list">
+          <article><span>01</span><div><h3>Learning-first support</h3><p>Guidance that develops understanding and independent skills.</p></div></article>
+          <article><span>02</span><div><h3>Academic integrity</h3><p>Support that helps students develop and submit their own work responsibly.</p></div></article>
+          <article><span>03</span><div><h3>Confidential service</h3><p>Details shared with KGE are handled with discretion.</p></div></article>
+          <article><span>04</span><div><h3>Clear communication</h3><p>Transparent scope, practical next steps and timely updates.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audience-section" id="audience">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Who we support</p>
+            <h2>For students<br>moving forward.</h2>
+          </div>
+          <p>Support across academic levels, disciplines and study destinations.</p>
+        </div>
+        <div class="audience-grid">
+          <article><span>01</span><h3>Undergraduate students</h3><p>Navigate unfamiliar academic conventions, assessment styles and expectations.</p></article>
+          <article><span>02</span><h3>Postgraduate students</h3><p>Build subject understanding, writing skills and stronger study habits.</p></article>
+          <article><span>03</span><h3>Diverse disciplines</h3><p>Humanities, business, social sciences, technology and more.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="kicker">Questions</p>
+          <h2>Have a question?<br>Ask us anything.</h2>
+          <p>Not ready to submit yet? Tell us about your task or ask about support, timelines or scope.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>What kind of support does KGE provide?<span>+</span></summary><p>We provide learning-first guidance for assignments, projects, dissertations, presentations, exam preparation and academic writing.</p></details>
+          <details><summary>Will KGE write my work for me?<span>+</span></summary><p>No. KGE supports learning, planning, feedback and understanding. Students remain responsible for their own work and academic integrity.</p></details>
+          <details><summary>How does the first conversation work?<span>+</span></summary><p>Share your brief, goals, deadline and the area where you need clarity. We will discuss an appropriate support plan and scope.</p></details>
+          <details><summary>Is my information confidential?<span>+</span></summary><p>KGE treats information shared during consultation with discretion and uses it only to understand your support needs.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="kicker light">Ready to begin?</p>
+          <h2>Your next academic<br>step, made clearer.</h2>
+          <p>Share your brief and goals. We’ll help you understand the next practical step.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 95300 54349 ↗</b></a>
+            <a href="mailto:kunalglobaled@gmail.com"><span>Email</span><b>kunalglobaled@gmail.com ↗</b></a>
+          </div>
+        </div>
+        <form id="enquiry" class="enquiry-form">
+          <div class="form-heading"><span>Start a conversation</span><p>Share a few details and continue on WhatsApp.</p></div>
+          <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+          <div class="form-row">
+            <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+            <label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="+91"></label>
+          </div>
+          <label>Academic level<select name="level" required><option value="">Select your level</option><option>Undergraduate</option><option>Postgraduate</option><option>Doctoral / Thesis</option><option>Other</option></select></label>
+          <label>Support needed<select name="support" required><option value="">Choose a service</option><option>Assignments</option><option>Projects</option><option>Dissertations & thesis</option><option>Presentations</option><option>Exam preparation</option><option>Writing & editing</option><option>Other</option></select></label>
+          <label>Brief details<textarea name="message" rows="4" placeholder="Task, deadline or where you need clarity"></textarea></label>
+          <label class="consent"><input type="checkbox" required> I agree to share these details with KGE via WhatsApp.</label>
+          <button class="button button-primary" type="submit">Continue on WhatsApp <span>↗</span></button>
+          <small>Your details are not stored by this website. WhatsApp opens with your message ready to send.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
+      <div class="footer-links"><a href="https://www.instagram.com/kunalglobal_ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div>
+      <p>© <span id="year"></span> Kunal GlobalEd.</p>
+    </div>
+  </footer>
+  <a class="floating" href="https://wa.me/919530054349" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+</body>
+</html>
