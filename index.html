@@ -4,14 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Learning-first academic support for assignments, projects, dissertations, presentations, exam preparation and writing.">
-  <meta name="theme-color" content="#0b1f33">
+  <meta name="theme-color" content="#14243d">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kunal GlobalEd | Academic Support. Real Progress.">
+  <meta property="og:description" content="Structured, learning-first academic guidance for assignments, research, dissertations and writing.">
+  <meta property="og:image" content="assets/kge-logo.jpeg">
+  <meta property="og:image:alt" content="Kunal GlobalEd logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kunal GlobalEd | Academic Support. Real Progress.">
+  <meta name="twitter:description" content="Structured, learning-first academic guidance for assignments, research, dissertations and writing.">
+  <meta name="twitter:image" content="assets/kge-logo.jpeg">
   <title>Kunal GlobalEd | Academic Support. Real Progress.</title>
   <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
+  <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Kunal GlobalEd",
+      "email": "kunalglobaled@gmail.com",
+      "telephone": "+91 95300 54349",
+      "description": "Learning-first academic support for students globally.",
+      "sameAs": [
+        "https://www.instagram.com/kunalglobal.ed",
+        "https://www.linkedin.com/in/KunalGlobalEd",
+        "https://t.me/KunalGlobalEd"
+      ]
+    }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -24,11 +50,13 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
         <a href="#services">Services</a>
+        <a href="#universities">Universities</a>
         <a href="#approach">How it works</a>
         <a href="#commitments">Why KGE</a>
-        <a href="#audience">Who we support</a>
-        <a class="nav-cta" href="#contact">Start a conversation <span>↗</span></a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">Start a conversation <span>↗</span></a>
       </nav>
     </div>
   </header>
@@ -41,11 +69,11 @@
       <div class="hero-glow"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="hero-badge"><span></span> Learning-first academic support</div>
-          <h1>Turn complex work<br>into <em>clear progress.</em></h1>
-          <p class="hero-intro">Structured academic guidance for assignments, research, dissertations and writing—built around your brief, learning goals and deadlines.</p>
+          <div class="hero-badge"><span></span> International academic support & learning guidance</div>
+          <h1>Academic clarity,<br><em>built for your future.</em></h1>
+          <p class="hero-intro">A premium international support brand for assignments, research, dissertations and writing—combining structured guidance, academic consultancy and learning-first support.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Discuss your brief <span>↗</span></a>
+            <a class="button button-primary" href="contact.html">Discuss your brief <span>↗</span></a>
             <a class="button button-secondary" href="#services">Explore services <span>↓</span></a>
           </div>
           <div class="hero-trust">
@@ -55,58 +83,29 @@
           </div>
         </div>
 
-        <div class="support-panel" aria-label="KGE quick support planner">
+        <div class="support-panel" aria-label="KGE academic support snapshot">
           <div class="panel-header">
             <div>
-              <span>KGE / SUPPORT PLANNER</span>
-              <strong>Start with your brief</strong>
+              <span>KGE / SUPPORT EXPERIENCE</span>
+              <strong>Clarity from the first conversation</strong>
             </div>
-            <span class="panel-live"><i></i> No account needed</span>
+            <span class="panel-live"><i></i> Personalised</span>
           </div>
           <div class="panel-main">
-            <div class="panel-label">TELL US WHAT YOU NEED</div>
+            <div class="panel-label">A CLEARER ACADEMIC JOURNEY</div>
             <div class="panel-title">
               <span class="panel-icon">KGE</span>
               <div>
-                <strong>Build a clear support plan</strong>
-                <small>Choose your needs and continue on WhatsApp</small>
+                <strong>Support built around your goals</strong>
+                <small>Learning-first guidance for every stage</small>
               </div>
             </div>
-            <form id="quick-enquiry" class="quick-form">
-              <label>Support needed
-                <select name="support" required>
-                  <option value="">Choose a service</option>
-                  <option>Assignments</option>
-                  <option>Projects</option>
-                  <option>Dissertations & thesis</option>
-                  <option>Presentations</option>
-                  <option>Exam preparation</option>
-                  <option>Writing & editing</option>
-                  <option>Other</option>
-                </select>
-              </label>
-              <div class="quick-row">
-                <label>Academic level
-                  <select name="level" required>
-                    <option value="">Select level</option>
-                    <option>Undergraduate</option>
-                    <option>Postgraduate</option>
-                    <option>Doctoral / Thesis</option>
-                    <option>Other</option>
-                  </select>
-                </label>
-                <label>Deadline
-                  <input type="date" name="deadline" required>
-                </label>
-              </div>
-              <button class="quick-button" type="submit">Get a clear next step <span>↗</span></button>
-              <small>Your details stay private and are shared only through WhatsApp.</small>
-            </form>
-            <div class="quick-next">
-              <span>WHAT HAPPENS NEXT</span>
-              <div><b>01</b><p>We review your brief and goals.</p></div>
-              <div><b>02</b><p>We discuss scope, timeline and next steps.</p></div>
+            <div class="support-snapshot">
+              <article><span>01</span><div><b>Understand the brief</b><p>Requirements, goals and deadlines made clear.</p></div></article>
+              <article><span>02</span><div><b>Build a practical plan</b><p>Manageable steps aligned to your academic needs.</p></div></article>
+              <article><span>03</span><div><b>Move forward with confidence</b><p>Structured feedback and learning-focused guidance.</p></div></article>
             </div>
+            <div class="snapshot-highlight"><strong>500+</strong><span>students supported across international academic destinations</span></div>
           </div>
           <div class="panel-footer">
             <span><i></i> Academic integrity</span>
@@ -119,6 +118,48 @@
         <span>KGE STANDARD</span>
         <div><b>Brief-led</b><i>•</i><b>Learning-first</b><i>•</i><b>Confidential</b><i>•</i><b>Student-owned</b></div>
         <p>Support shaped around your goals.</p>
+      </div>
+    </section>
+
+    <section class="country-section" aria-label="Countries covered by KGE">
+      <div class="wrap country-grid">
+        <div>
+          <p class="kicker">Countries we support</p>
+          <h2>International guidance,<br>wherever you study.</h2>
+          <p>We support students studying in major international academic destinations and can discuss requirements for other countries.</p>
+          <a class="text-link" href="#contact">Ask about your country <span>↗</span></a>
+        </div>
+        <div class="country-cloud">
+          <span>USA</span><span>Canada</span><span>Australia</span><span>England</span>
+          <span>Kazakhstan</span><span>United Arab Emirates</span><span>India</span><span>New Zealand</span>
+          <span>Ireland</span><span>Germany</span><span>Singapore</span><span>Malaysia</span>
+          <span>Qatar</span><span>Saudi Arabia</span><span>Europe</span><span>And many more</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="student-experience-section">
+      <div class="wrap student-experience-grid">
+        <div>
+          <p class="kicker">The student experience</p>
+          <h2>A positive experience,<br>from brief to progress.</h2>
+          <p>Students value clarity, respectful communication and guidance that helps them understand the work—not shortcuts.</p>
+        </div>
+        <div class="experience-card">
+          <div class="experience-stars">WHAT STUDENTS VALUE</div>
+          <blockquote>Clear guidance makes academic work feel manageable and helps students move forward with confidence.</blockquote>
+          <p>A positive support experience</p>
+          <div class="experience-tags"><span>Clear communication</span><span>Personalised support</span><span>Learning-first</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-section" aria-label="KGE student support highlights">
+      <div class="wrap proof-grid">
+        <article><strong>500+</strong><span>Students supported</span></article>
+        <article><strong>5</strong><span>Target regions</span></article>
+        <article><strong>6</strong><span>Core support services</span></article>
+        <article><strong>1:1</strong><span>Personalised guidance</span></article>
       </div>
     </section>
 
@@ -138,57 +179,142 @@
       </div>
     </section>
 
+    <section class="section universities-section" id="universities">
+      <div class="wrap">
+        <div class="section-heading university-heading">
+          <div>
+            <p class="kicker">International university support</p>
+            <h2>Academic guidance for students around the world.</h2>
+          </div>
+          <p>Support for students navigating the academic expectations of leading universities across the USA, UK, Canada, Australia, New Zealand, Kazakhstan and the UAE.</p>
+        </div>
+        <div class="university-filters" aria-label="Filter universities by country">
+          <button class="active" type="button" data-country="all">All destinations</button>
+          <button type="button" data-country="usa">USA</button>
+          <button type="button" data-country="uk">England / UK</button>
+          <button type="button" data-country="canada">Canada</button>
+          <button type="button" data-country="australia">Australia</button>
+          <button type="button" data-country="new-zealand">New Zealand</button>
+          <button type="button" data-country="kazakhstan">Kazakhstan</button>
+          <button type="button" data-country="uae">UAE</button>
+        </div>
+        <div class="university-grid">
+          <article data-country="usa"><div class="university-image"><img src="assets/university-harvard.jpg" alt="Harvard University campus" loading="lazy"><span>USA</span></div><div class="university-body"><div class="university-mark">H</div><h3>Harvard University</h3><p>Guidance for demanding coursework, research and academic writing.</p></div></article>
+          <article data-country="usa"><div class="university-image"><img src="assets/university-stanford.jpg" alt="Stanford University campus" loading="lazy"><span>USA</span></div><div class="university-body"><div class="university-mark">S</div><h3>Stanford University</h3><p>Structured support for projects, research and technical assignments.</p></div></article>
+          <article data-country="usa"><div class="university-image"><img src="assets/university-mit.jpg" alt="MIT campus" loading="lazy"><span>USA</span></div><div class="university-body"><div class="university-mark">MIT</div><h3>Massachusetts Institute of Technology</h3><p>Clear guidance for technical, analytical and research-focused work.</p></div></article>
+          <article data-country="uk"><div class="university-image"><img src="assets/university-oxford.jpg" alt="University of Oxford campus" loading="lazy"><span>ENGLAND / UK</span></div><div class="university-body"><div class="university-mark">OX</div><h3>University of Oxford</h3><p>Support for essays, tutorials, dissertations and research.</p></div></article>
+          <article data-country="uk"><div class="university-image"><img src="assets/university-cambridge.jpg" alt="University of Cambridge campus" loading="lazy"><span>ENGLAND / UK</span></div><div class="university-body"><div class="university-mark">C</div><h3>University of Cambridge</h3><p>Clear planning and feedback for complex academic work.</p></div></article>
+          <article data-country="uk"><div class="university-image"><img src="assets/university-imperial.jpg" alt="Imperial College London campus" loading="lazy"><span>ENGLAND / UK</span></div><div class="university-body"><div class="university-mark">IC</div><h3>Imperial College London</h3><p>Guidance for science, engineering, data and technical writing.</p></div></article>
+          <article data-country="canada"><div class="university-image"><img src="assets/university-toronto.jpg" alt="University of Toronto campus" loading="lazy"><span>CANADA</span></div><div class="university-body"><div class="university-mark">UT</div><h3>University of Toronto</h3><p>Support for assignments, projects and postgraduate study.</p></div></article>
+          <article data-country="canada"><div class="university-image"><img src="assets/university-mcgill.jpg" alt="McGill University campus" loading="lazy"><span>CANADA</span></div><div class="university-body"><div class="university-mark">M</div><h3>McGill University</h3><p>Structured guidance for research, essays and dissertation work.</p></div></article>
+          <article data-country="canada"><div class="university-image"><img src="assets/university-ubc.jpg" alt="University of British Columbia campus" loading="lazy"><span>CANADA</span></div><div class="university-body"><div class="university-mark">UBC</div><h3>University of British Columbia</h3><p>Learning-first support across coursework and academic disciplines.</p></div></article>
+          <article data-country="australia"><div class="university-image"><img src="assets/university-melbourne.jpg" alt="University of Melbourne campus" loading="lazy"><span>AUSTRALIA</span></div><div class="university-body"><div class="university-mark">M</div><h3>University of Melbourne</h3><p>Learning-first guidance across subjects and academic levels.</p></div></article>
+          <article data-country="australia"><div class="university-image"><img src="assets/university-sydney.jpg" alt="University of Sydney campus" loading="lazy"><span>AUSTRALIA</span></div><div class="university-body"><div class="university-mark">US</div><h3>University of Sydney</h3><p>Clear support for essays, research and postgraduate assignments.</p></div></article>
+          <article data-country="australia"><div class="university-image"><img src="assets/university-anu.jpg" alt="Australian National University campus" loading="lazy"><span>AUSTRALIA</span></div><div class="university-body"><div class="university-mark">ANU</div><h3>Australian National University</h3><p>Academic planning and feedback for demanding research work.</p></div></article>
+          <article data-country="new-zealand"><div class="university-image"><img src="assets/university-auckland.jpg" alt="University of Auckland campus" loading="lazy"><span>NEW ZEALAND</span></div><div class="university-body"><div class="university-mark">A</div><h3>University of Auckland</h3><p>Academic clarity for coursework, research and presentations.</p></div></article>
+          <article data-country="new-zealand"><div class="university-image"><img src="assets/university-otago.jpg" alt="University of Otago campus" loading="lazy"><span>NEW ZEALAND</span></div><div class="university-body"><div class="university-mark">O</div><h3>University of Otago</h3><p>Guidance for academic writing, research and assessment preparation.</p></div></article>
+          <article data-country="new-zealand"><div class="university-image"><img src="assets/university-waikato.jpg" alt="University of Waikato campus" loading="lazy"><span>NEW ZEALAND</span></div><div class="university-body"><div class="university-mark">W</div><h3>University of Waikato</h3><p>Structured support for projects, reports and postgraduate study.</p></div></article>
+          <article data-country="kazakhstan"><div class="university-image"><img src="assets/university-nazarbayev.jpg" alt="Nazarbayev University campus" loading="lazy"><span>KAZAKHSTAN</span></div><div class="university-body"><div class="university-mark">NU</div><h3>Nazarbayev University</h3><p>Academic guidance for research, reports and technical subjects.</p></div></article>
+          <article data-country="kazakhstan"><div class="university-image"><img src="assets/university-kazakh-national.jpg" alt="Kazakh National University campus" loading="lazy"><span>KAZAKHSTAN</span></div><div class="university-body"><div class="university-mark">KNU</div><h3>Kazakh National University</h3><p>Support for essays, coursework and academic writing.</p></div></article>
+          <article data-country="kazakhstan"><div class="university-image"><img src="assets/university-kbtu.jpg" alt="Kazakh-British Technical University campus" loading="lazy"><span>KAZAKHSTAN</span></div><div class="university-body"><div class="university-mark">KBTU</div><h3>KBTU</h3><p>Guidance for engineering, technology and project-based work.</p></div></article>
+          <article data-country="uae"><div class="university-image"><img src="assets/university-khalifa.jpg" alt="Khalifa University campus" loading="lazy"><span>UNITED ARAB EMIRATES</span></div><div class="university-body"><div class="university-mark">K</div><h3>Khalifa University</h3><p>Support for science, engineering, research and technical reports.</p></div></article>
+          <article data-country="uae"><div class="university-image"><img src="assets/university-aus-sharjah.jpg" alt="American University of Sharjah campus" loading="lazy"><span>UNITED ARAB EMIRATES</span></div><div class="university-body"><div class="university-mark">AUS</div><h3>American University of Sharjah</h3><p>Clear guidance for assignments, essays and presentations.</p></div></article>
+          <article data-country="uae"><div class="university-image"><img src="assets/university-dubai.jpg" alt="University of Dubai campus" loading="lazy"><span>UNITED ARAB EMIRATES</span></div><div class="university-body"><div class="university-mark">UD</div><h3>University of Dubai</h3><p>Support for business, management and postgraduate coursework.</p></div></article>
+        </div>
+        <p class="university-disclaimer">University names are shown as examples of international study destinations. KGE is independent and is not affiliated with or endorsed by these institutions.</p>
+      </div>
+    </section>
+
+    <section class="mission-section">
+      <div class="wrap mission-grid">
+        <article>
+          <span>OUR MISSION</span>
+          <h2>Make academic progress clearer, more structured and more independent.</h2>
+          <p>We help students understand requirements, organise ideas and strengthen their own academic capabilities through practical, learning-first guidance.</p>
+        </article>
+        <article>
+          <span>OUR VISION</span>
+          <h2>A global community of confident, responsible and capable learners.</h2>
+          <p>We aim to support students across academic levels and cultures with respectful guidance, clear communication and high standards of integrity.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="section services-section" id="services">
       <div class="wrap">
         <div class="section-heading">
           <div>
             <p class="kicker">What we do</p>
-            <h2>Support for every<br>stage of your work.</h2>
+            <h2>Every format.<br>Every subject.</h2>
           </div>
           <p>Flexible guidance for different formats, subjects and levels of study—matched to your brief and learning goals.</p>
         </div>
         <div class="service-grid">
-          <article class="service-card featured">
-            <div class="card-top"><span>01</span><i>↗</i></div>
-            <div class="service-icon">A+</div>
-            <h3>Assignments</h3>
-            <p>Brief interpretation, planning, research guidance and editing.</p>
-            <div class="card-tags"><span>Planning</span><span>Research</span><span>Editing</span></div>
+          <article class="service-card">
+            <div class="service-image">
+              <img src="assets/service-writing.jpg" alt="Student writing and reviewing an academic assignment" loading="lazy">
+              <div class="card-top"><span>01</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Assignments & academic writing</h3>
+              <p>Brief interpretation, planning, research guidance and editing for essays, reports and coursework.</p>
+              <div class="card-tags"><span>Essays</span><span>Reports</span><span>Editing</span></div>
+            </div>
           </article>
           <article class="service-card">
-            <div class="card-top"><span>02</span><i>↗</i></div>
-            <div class="service-icon">P</div>
-            <h3>Projects</h3>
-            <p>Topic development, planning, structure and presentation support.</p>
-            <div class="card-tags"><span>Structure</span><span>Planning</span></div>
+            <div class="service-image">
+              <img src="assets/service-coding.jpg" alt="Programming code displayed on a laptop screen" loading="lazy">
+              <div class="card-top"><span>02</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Programming & projects</h3>
+              <p>Guidance for coding assignments, project structure, debugging and technical explanations.</p>
+              <div class="card-tags"><span>Python</span><span>Web</span><span>SQL</span></div>
+            </div>
           </article>
           <article class="service-card">
-            <div class="card-top"><span>03</span><i>↗</i></div>
-            <div class="service-icon">D</div>
-            <h3>Dissertations & thesis</h3>
-            <p>Research planning, chapter feedback and academic writing guidance.</p>
-            <div class="card-tags"><span>Research</span><span>Chapters</span></div>
+            <div class="service-image">
+              <img src="assets/service-typing.jpg" alt="Student typing an academic document" loading="lazy">
+              <div class="card-top"><span>03</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Typing & transcription</h3>
+              <p>Accurate formatting of handwritten notes, audio, scanned PDFs and document drafts.</p>
+              <div class="card-tags"><span>Audio</span><span>Handwriting</span><span>PDF</span></div>
+            </div>
           </article>
           <article class="service-card">
-            <div class="card-top"><span>04</span><i>↗</i></div>
-            <div class="service-icon">S</div>
-            <h3>Presentations</h3>
-            <p>Storyline, slide structure, visual clarity and delivery coaching.</p>
-            <div class="card-tags"><span>Slides</span><span>Delivery</span></div>
+            <div class="service-image">
+              <img src="assets/service-research.jpg" alt="Research data and analysis materials on a desk" loading="lazy">
+              <div class="card-top"><span>04</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Research & data analysis</h3>
+              <p>Literature review, case study, statistics and data interpretation with clear findings.</p>
+              <div class="card-tags"><span>SPSS</span><span>R</span><span>Excel</span></div>
+            </div>
           </article>
           <article class="service-card">
-            <div class="card-top"><span>05</span><i>↗</i></div>
-            <div class="service-icon">E</div>
-            <h3>Exam preparation</h3>
-            <p>Concept revision, practice questions and focused study strategies.</p>
-            <div class="card-tags"><span>Revision</span><span>Practice</span></div>
+            <div class="service-image">
+              <img src="assets/service-thesis.jpg" alt="Library shelves for dissertation and thesis research" loading="lazy">
+              <div class="card-top"><span>05</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Dissertations & thesis</h3>
+              <p>Research planning, chapter feedback, methodology guidance and academic writing support.</p>
+              <div class="card-tags"><span>Proposal</span><span>Chapters</span><span>Methodology</span></div>
+            </div>
           </article>
           <article class="service-card">
-            <div class="card-top"><span>06</span><i>↗</i></div>
-            <div class="service-icon">W</div>
-            <h3>Writing & editing</h3>
-            <p>Clarity, grammar, flow, formatting and referencing feedback.</p>
-            <div class="card-tags"><span>Clarity</span><span>Referencing</span></div>
+            <div class="service-image">
+              <img src="assets/service-presentation.jpg" alt="Students preparing a presentation together" loading="lazy">
+              <div class="card-top"><span>06</span><i>↗</i></div>
+            </div>
+            <div class="service-body">
+              <h3>Presentations & slides</h3>
+              <p>Storyline, slide structure, visual clarity, speaker notes and delivery coaching.</p>
+              <div class="card-tags"><span>Slides</span><span>Posters</span><span>Delivery</span></div>
+            </div>
           </article>
         </div>
       </div>
@@ -268,7 +394,7 @@
           <p class="kicker light">Why KGE</p>
           <h2>Built around<br>confidence,<br>not shortcuts.</h2>
           <p>Our role is to help students understand the work and strengthen their own academic capabilities.</p>
-          <a class="button button-primary" href="#contact">Talk to KGE <span>↗</span></a>
+          <a class="button button-primary" href="contact.html">Talk to KGE <span>↗</span></a>
         </div>
         <div class="commitment-list">
           <article><span>01</span><div><h3>Learning-first support</h3><p>Guidance that develops understanding and independent skills.</p></div></article>
@@ -313,30 +439,16 @@
     </section>
 
     <section class="contact-section" id="contact">
-      <div class="wrap contact-grid">
+      <div class="wrap contact-grid contact-grid-simple">
         <div class="contact-copy">
           <p class="kicker light">Ready to begin?</p>
           <h2>Your next academic<br>step, made clearer.</h2>
           <p>Share your brief and goals. We’ll help you understand the next practical step.</p>
           <div class="contact-links">
-            <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 95300 54349 ↗</b></a>
+            <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt="WhatsApp"></span><b>+91 95300 54349 ↗</b></a>
             <a href="mailto:kunalglobaled@gmail.com"><span>Email</span><b>kunalglobaled@gmail.com ↗</b></a>
           </div>
         </div>
-        <form id="enquiry" class="enquiry-form">
-          <div class="form-heading"><span>Start a conversation</span><p>Share a few details and continue on WhatsApp.</p></div>
-          <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
-          <div class="form-row">
-            <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
-            <label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="+91"></label>
-          </div>
-          <label>Academic level<select name="level" required><option value="">Select your level</option><option>Undergraduate</option><option>Postgraduate</option><option>Doctoral / Thesis</option><option>Other</option></select></label>
-          <label>Support needed<select name="support" required><option value="">Choose a service</option><option>Assignments</option><option>Projects</option><option>Dissertations & thesis</option><option>Presentations</option><option>Exam preparation</option><option>Writing & editing</option><option>Other</option></select></label>
-          <label>Brief details<textarea name="message" rows="4" placeholder="Task, deadline or where you need clarity"></textarea></label>
-          <label class="consent"><input type="checkbox" required> I agree to share these details with KGE via WhatsApp.</label>
-          <button class="button button-primary" type="submit">Continue on WhatsApp <span>↗</span></button>
-          <small>Your details are not stored by this website. WhatsApp opens with your message ready to send.</small>
-        </form>
       </div>
     </section>
   </main>
@@ -344,10 +456,11 @@
   <footer>
     <div class="wrap footer-grid">
       <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
-      <div class="footer-links"><a href="https://www.instagram.com/kunalglobal_ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div>
+      <div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div>
+      <div class="footer-policy-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="academic-integrity.html">Academic Integrity</a><a href="cookie-policy.html">Cookies</a></div>
       <p>© <span id="year"></span> Kunal GlobalEd.</p>
     </div>
   </footer>
-  <a class="floating" href="https://wa.me/919530054349" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+  <a class="floating" href="https://wa.me/919530054349" target="_blank" rel="noopener" aria-label="Chat with KGE on WhatsApp"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""><span>↗</span></a>
 </body>
 </html>

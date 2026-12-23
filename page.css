@@ -1,0 +1,165 @@
+.page-hero {
+  padding: 110px 0 75px;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(198,166,107,.16), transparent 30%),
+    var(--ink);
+}
+
+.page-hero .kicker { color: var(--mint-strong); }
+.page-hero h1 { max-width: 850px; font-size: clamp(48px,7vw,86px); letter-spacing: -4px; }
+.page-hero p:last-child { max-width: 650px; margin: 24px 0 0; color: #b7c7d1; font-size: 17px; }
+
+.page-shell {
+  padding: 95px 0 120px;
+  background: var(--paper);
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: .35fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.page-sidebar {
+  position: sticky;
+  top: 120px;
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.page-sidebar span {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--teal);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.page-sidebar a {
+  display: block;
+  padding: 10px 0;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.page-sidebar a:last-child { border-bottom: 0; }
+
+.policy-content {
+  max-width: 810px;
+  padding: 10px 0;
+}
+
+.policy-content h2 {
+  margin: 58px 0 16px;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+
+.policy-content h2:first-child { margin-top: 0; }
+.policy-content h3 { margin-top: 30px; font-size: 20px; }
+.policy-content p, .policy-content li { color: #536b7b; font-size: 15px; }
+.policy-content ul { padding-left: 21px; }
+.policy-content a { color: var(--teal); font-weight: 700; }
+
+.policy-note {
+  margin: 30px 0;
+  padding: 22px;
+  background: rgba(197,154,83,.11);
+  border-left: 4px solid var(--gold);
+  border-radius: 4px;
+}
+
+.policy-note p { margin: 0; }
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 1fr .7fr;
+  gap: 70px;
+  align-items: start;
+  margin-bottom: 90px;
+}
+
+.about-intro h2 { font-size: clamp(40px,5vw,68px); letter-spacing: -3px; }
+.about-intro p { color: var(--muted); font-size: 16px; }
+
+.founder-card {
+  padding: 38px;
+  color: var(--white);
+  background: var(--ink);
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+}
+
+.founder-card span {
+  color: var(--mint-strong);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.founder-card h2 { margin-top: 50px; font-size: 30px; }
+.founder-card p { color: #aebfc9; font-size: 14px; }
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.about-values article {
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.about-values span { color: var(--teal); font-size: 10px; font-weight: 800; }
+.about-values h3 { margin-top: 50px; font-size: 21px; }
+.about-values p { color: var(--muted); font-size: 13px; }
+
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.contact-page-copy h2 { font-size: clamp(40px,5vw,65px); letter-spacing: -3px; }
+.contact-page-copy > p { color: var(--muted); font-size: 15px; }
+.contact-page-links { display: grid; margin-top: 40px; border-top: 1px solid var(--line); }
+.contact-page-links a { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.contact-page-links span { color: var(--teal); font-size: 9px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+.contact-page-links b { font-size: 12px; }
+
+.contact-page-form {
+  display: grid;
+  gap: 18px;
+  padding: 36px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.contact-page-form h2 { font-size: 27px; }
+.contact-page-form p { margin: -8px 0 10px; color: var(--muted); font-size: 12px; }
+.contact-page-form .button { width: 100%; }
+.contact-page-form small { color: var(--muted); font-size: 9px; text-align: center; }
+
+@media (max-width: 800px) {
+  .page-hero { padding: 90px 0 55px; }
+  .page-hero h1 { font-size: 48px; letter-spacing: -2px; }
+  .page-layout,.about-intro,.contact-page-grid { grid-template-columns: 1fr; gap: 45px; }
+  .page-sidebar { position: static; }
+  .about-values { grid-template-columns: 1fr; }
+  .contact-page-form { padding: 26px 20px; }
+}

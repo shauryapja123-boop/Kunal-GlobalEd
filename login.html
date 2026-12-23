@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KGE student login and academic support enquiry access.">
+  <meta name="theme-color" content="#14243d">
+  <title>Student Login | Kunal GlobalEd</title>
+  <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="login.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
+      <button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">Start a conversation <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="login-page">
+    <div class="login-visual">
+      <div class="login-visual-content">
+        <p class="kicker light">Student access</p>
+        <h1>Your academic journey,<br><em>one clear space.</em></h1>
+        <p>Student portal access will support brief tracking, communication and progress updates in a later phase.</p>
+        <div class="login-benefits">
+          <span><i>✓</i> Clear support milestones</span>
+          <span><i>✓</i> Confidential communication</span>
+          <span><i>✓</i> Learning-first guidance</span>
+        </div>
+      </div>
+      <div class="login-orbit orbit-a"></div>
+      <div class="login-orbit orbit-b"></div>
+    </div>
+
+    <div class="login-panel">
+      <div class="login-card">
+        <div class="login-heading">
+          <span>STUDENT LOGIN</span>
+          <h2>Welcome back.</h2>
+          <p>Sign in to your KGE student account.</p>
+        </div>
+
+        <form id="student-login" class="login-form">
+          <label>Email address<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+          <label>Password<input type="password" name="password" required minlength="6" autocomplete="current-password" placeholder="Enter your password"></label>
+          <div class="login-options">
+            <label class="remember"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="contact.html">Need help?</a>
+          </div>
+          <button class="button button-primary" type="submit">Sign in <span>↗</span></button>
+          <p id="login-status" class="login-status" aria-live="polite"></p>
+        </form>
+
+        <div class="login-divider"><span>New to KGE?</span></div>
+        <details class="student-inquiry">
+          <summary>Submit a student enquiry <span>+</span></summary>
+          <form id="student-inquiry" class="student-inquiry-form">
+            <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+            <label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="+91"></label>
+            <label>Country / region
+              <select name="country" required>
+                <option value="">Select country</option>
+                <option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>New Zealand</option><option>Kazakhstan</option><option>United Arab Emirates</option><option>India</option><option>Other</option>
+              </select>
+            </label>
+            <label>Support needed
+              <select name="support" required>
+                <option value="">Choose a service</option>
+                <option>Assignments</option><option>Projects</option><option>Dissertations & thesis</option><option>Presentations</option><option>Exam preparation</option><option>Writing & editing</option><option>Other</option>
+              </select>
+            </label>
+            <label>Academic level
+              <select name="level" required>
+                <option value="">Select level</option>
+                <option>Undergraduate</option><option>Postgraduate</option><option>Doctoral / Thesis</option><option>Other</option>
+              </select>
+            </label>
+            <label>Brief details<textarea name="message" rows="3" placeholder="Task, deadline or where you need clarity"></textarea></label>
+            <label class="consent"><input type="checkbox" required> I agree to share these details with KGE.</label>
+            <input class="honeypot" name="website" autocomplete="off" tabindex="-1" aria-hidden="true">
+            <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue <span>↗</span></button>
+          </form>
+        </details>
+        <a class="login-whatsapp" href="https://wa.me/919530054349" target="_blank" rel="noopener">
+          <img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt="">
+          <span>Ask for access</span>
+        </a>
+        <small class="login-note">The full student portal is coming in a later phase. Current enquiries are handled securely through WhatsApp.</small>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

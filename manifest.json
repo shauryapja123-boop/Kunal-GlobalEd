@@ -1,0 +1,16 @@
+{
+  "name": "Kunal GlobalEd",
+  "short_name": "KGE",
+  "description": "Learning-first academic support for students globally.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#14243d",
+  "icons": [
+    {
+      "src": "assets/kge-logo.jpeg",
+      "sizes": "any",
+      "type": "image/jpeg"
+    }
+  ]
+}

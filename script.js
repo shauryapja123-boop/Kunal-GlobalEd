@@ -15,10 +15,11 @@ nav.querySelectorAll('a').forEach((link) => {
   });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+const yearElement = document.querySelector('#year');
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 document.querySelectorAll(
-  '.section-heading, .service-card, .coverage-grid article, .field-cloud span, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
+  '.proof-grid article, .section-heading, .university-grid article, .service-card, .coverage-grid article, .field-cloud span, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
 ).forEach((element) => element.classList.add('reveal'));
 
 const revealObserver = new IntersectionObserver((entries) => {
@@ -32,37 +33,64 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
 
-document.querySelector('#enquiry').addEventListener('submit', (event) => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const message = [
-    'Hello Kunal GlobalEd! I would like to discuss academic support.',
-    '',
-    `Name: ${data.get('name')}`,
-    `Email: ${data.get('email')}`,
-    `Phone: ${data.get('phone')}`,
-    `Academic level: ${data.get('level')}`,
-    `Support needed: ${data.get('support')}`,
-    `Brief details: ${data.get('message') || 'Not provided'}`
-  ].join('\n');
+const universityFilters = document.querySelectorAll('.university-filters button');
+const universityCards = document.querySelectorAll('.university-grid article');
 
-  window.location.href = `https://wa.me/919530054349?text=${encodeURIComponent(message)}`;
+universityFilters.forEach((button) => {
+  button.addEventListener('click', () => {
+    const country = button.dataset.country;
+    universityFilters.forEach((item) => item.classList.remove('active'));
+    button.classList.add('active');
+    universityCards.forEach((card) => {
+      card.classList.toggle('hidden', country !== 'all' && card.dataset.country !== country);
+    });
+  });
 });
 
-const quickForm = document.querySelector('#quick-enquiry');
-const deadlineInput = quickForm.querySelector('[name="deadline"]');
-deadlineInput.min = new Date().toISOString().split('T')[0];
-
-quickForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const message = [
-    'Hello Kunal GlobalEd! I would like to discuss academic support.',
-    '',
-    `Support needed: ${data.get('support')}`,
-    `Academic level: ${data.get('level')}`,
-    `Deadline: ${data.get('deadline')}`
-  ].join('\n');
-
+function openWhatsApp(message) {
   window.location.href = `https://wa.me/919530054349?text=${encodeURIComponent(message)}`;
-});
+}
+
+function handleEnquiry(form) {
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+
+    if (data.get('website')) return;
+
+    const message = [
+      'Hello Kunal GlobalEd! I would like to discuss academic support.',
+      '',
+      `Name: ${data.get('name')}`,
+      `Email: ${data.get('email')}`,
+      `Phone: ${data.get('phone')}`,
+      `Country / region: ${data.get('country') || 'Not provided'}`,
+      `Preferred currency: ${data.get('currency') || 'Not provided'}`,
+      `Preferred time zone: ${data.get('timezone') || 'Not provided'}`,
+      `Academic level: ${data.get('level')}`,
+      `Support needed: ${data.get('support')}`,
+      `Brief details: ${data.get('message') || 'Not provided'}`
+    ].join('\n');
+
+    openWhatsApp(message);
+  });
+}
+
+const enquiryForm = document.querySelector('#enquiry');
+if (enquiryForm) handleEnquiry(enquiryForm);
+
+const contactEnquiry = document.querySelector('#contact-enquiry');
+if (contactEnquiry) handleEnquiry(contactEnquiry);
+
+const studentInquiry = document.querySelector('#student-inquiry');
+if (studentInquiry) handleEnquiry(studentInquiry);
+
+const studentLogin = document.querySelector('#student-login');
+if (studentLogin) {
+  studentLogin.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const status = document.querySelector('#login-status');
+    status.textContent = 'Student portal login is coming in the next phase. Request access through WhatsApp for current support.';
+  });
+}
+

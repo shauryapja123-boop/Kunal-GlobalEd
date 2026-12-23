@@ -4,7 +4,7 @@
   "description": "Modern responsive website for Kunal GlobalEd academic support services.",
   "main": "script.js",
   "scripts": {
-    "test": "echo No tests configured",
+    "test": "node --check script.js",
     "start": "npx serve .",
     "dev": "npm start"
   },
