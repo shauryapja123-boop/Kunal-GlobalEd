@@ -14,7 +14,9 @@
 - International country, currency and time-zone choices added.
 - Instagram handle corrected to `@kunalglobal.ed`.
 - WhatsApp, email and phone links included.
-- Homepage quick support planner tested for JavaScript syntax.
+- Searchable subject explorer added with expandable disciplines and relevant service results.
+- Six detailed SEO-ready service pages added.
+- Learning guidance, tutoring, feedback and editing disclaimer added.
 - Dedicated About page added.
 - Dedicated Contact page added.
 - Standalone Student Login page added without adding a link to the homepage.
@@ -45,7 +47,7 @@
 - Production hosting account and deployment access.
 - Production backup and recovery arrangement.
 - Secure student authentication and portal backend.
-- Individual searchable service pages and target-country landing pages.
+- Target-country landing pages.
 - Customer portal and dashboard, planned for a later phase.
 - Legal review of policy pages.
 - Spam protection beyond the current honeypot and browser validation.

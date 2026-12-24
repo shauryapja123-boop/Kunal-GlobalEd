@@ -640,6 +640,30 @@ h1 em { color: var(--mint-strong); font-style: normal; }
   font-size: 13px;
   line-height: 1.35;
 }
+
+.learning-standard {
+  padding: 70px 0;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.learning-standard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.learning-standard h2 {
+  font-size: clamp(32px,4vw,52px);
+  letter-spacing: -2px;
+}
+
+.learning-standard p:not(.kicker) {
+  margin: 0;
+  color: #b8c7d0;
+  font-size: 15px;
+}
 .service-card { position: relative; overflow: hidden; min-height: 460px; padding: 0; background: var(--white); border: 1px solid rgba(20,36,61,.09); border-radius: 14px; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
 .service-card:hover { transform: translateY(-6px); box-shadow: 0 22px 55px rgba(11,31,51,.11); }
 .service-image { position: relative; overflow: hidden; height: 220px; background: var(--ink); }
@@ -665,7 +689,7 @@ h1 em { color: var(--mint-strong); font-style: normal; }
   gap: 11px;
 }
 
-.field-cloud span {
+.field-cloud a {
   padding: 12px 16px;
   color: #c7d5dd;
   background: rgba(255,255,255,.055);
@@ -675,11 +699,9 @@ h1 em { color: var(--mint-strong); font-style: normal; }
   font-weight: 700;
 }
 
-.field-cloud span:nth-child(2),
-.field-cloud span:nth-child(6),
-.field-cloud span:nth-child(9),
-.field-cloud span:nth-child(14),
-.field-cloud span:nth-child(20) {
+.field-cloud a:nth-child(2),
+.field-cloud a:nth-child(6),
+.field-cloud a:nth-child(9) {
   color: var(--ink);
   background: var(--mint);
   border-color: var(--mint);
@@ -844,6 +866,7 @@ footer { padding: 38px 0; color: var(--white); background: #071827; }
   .hero-proof div { justify-content: center; }
   .hero-proof p { text-align: center; }
   .intro-grid,.subjects-grid,.commitments-grid,.faq-grid,.contact-grid { grid-template-columns: 1fr; gap: 55px; }
+  .learning-standard-grid { grid-template-columns: 1fr; gap: 30px; }
   .country-grid,.student-experience-grid { grid-template-columns: 1fr; gap: 45px; }
   .proof-grid { grid-template-columns: repeat(2,1fr); }
   .proof-grid article:nth-child(3) { border-left: 1px solid var(--line); }
@@ -884,7 +907,7 @@ footer { padding: 38px 0; color: var(--white); background: #071827; }
   .process-grid { grid-template-columns: 1fr; }
   .process-grid article { min-height: 250px; }
   .process-grid article small { margin-top: 45px; }
-  .field-cloud span { padding: 11px 14px; }
+  .field-cloud a { padding: 11px 14px; }
   .audience-grid article { min-height: 250px; }
   .audience-grid h3 { margin-top: 65px; }
   .form-row { grid-template-columns: 1fr; }

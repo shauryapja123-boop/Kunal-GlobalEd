@@ -19,7 +19,7 @@ const yearElement = document.querySelector('#year');
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 document.querySelectorAll(
-  '.proof-grid article, .section-heading, .university-grid article, .service-card, .coverage-grid article, .field-cloud span, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
+  '.proof-grid article, .section-heading, .university-grid article, .service-card, .coverage-grid article, .field-cloud a, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
 ).forEach((element) => element.classList.add('reveal'));
 
 const revealObserver = new IntersectionObserver((entries) => {

@@ -25,6 +25,13 @@ This checks the JavaScript syntax.
 - `index.html` — homepage
 - `about.html` — about, mission and vision
 - `contact.html` — dedicated contact and enquiry page
+- `subjects.html` — searchable academic subject and service explorer
+- `assignment-help.html` — detailed assignment support page
+- `project-help.html` — detailed project guidance page
+- `dissertation-thesis-help.html` — detailed dissertation and thesis guidance page
+- `presentation-help.html` — detailed presentation support page
+- `exam-preparation.html` — detailed exam preparation and tutoring page
+- `writing-editing.html` — detailed writing and editing support page
 - `login.html` — standalone student login and enquiry page
 - `privacy.html` — privacy policy
 - `terms.html` — terms and conditions
@@ -36,6 +43,8 @@ This checks the JavaScript syntax.
 ## Form behavior
 
 The website is static. Enquiry forms validate input and open WhatsApp with a prefilled message. The visitor must review and send the message. No form details are stored by the website.
+
+KGE's public positioning is learning guidance, tutoring, feedback and editing. The website does not advertise outsourced assessment completion or examination completion.
 
 The student login page currently provides the future portal interface and clear status messaging. Authentication is not connected until a secure backend or identity provider is added.
 

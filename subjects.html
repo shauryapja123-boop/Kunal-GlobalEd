@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search KGE academic subjects and find relevant learning guidance, tutoring, feedback and editing services.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Academic Subjects & Services | Kunal GlobalEd">
+  <meta property="og:description" content="Browse academic disciplines and find relevant KGE learning support services.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14243d">
+  <title>Academic Subjects & Services | Kunal GlobalEd</title>
+  <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="subjects.css">
+  <script src="script.js" defer></script>
+  <script src="subjects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
+      <button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="about.html">About</a><a href="index.html#services">Services</a><a href="subjects.html">Subjects</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Start a conversation <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">Subject explorer</p>
+        <h1>Find the right academic support for your subject.</h1>
+        <p>Browse academic disciplines, select a subject and see the relevant KGE learning guidance services.</p>
+      </div>
+    </section>
+    <section class="subject-explorer">
+      <div class="wrap">
+        <div class="subject-search">
+          <label for="subject-search">Search for your subject</label>
+          <input id="subject-search" type="search" placeholder="Try: business, psychology, engineering..." autocomplete="off">
+          <p id="search-status" aria-live="polite">Browse disciplines below or search for a subject.</p>
+        </div>
+        <div class="subject-layout">
+          <div class="discipline-list">
+            <details open data-discipline="business">
+              <summary>Business & Management <span>+</span></summary>
+              <div class="subject-buttons">
+                <button type="button" data-subject="Business" data-services="assignments,projects,writing">Business</button>
+                <button type="button" data-subject="Management" data-services="assignments,projects,writing">Management</button>
+                <button type="button" data-subject="Marketing" data-services="assignments,presentations,writing">Marketing</button>
+                <button type="button" data-subject="Finance" data-services="assignments,projects,writing">Finance</button>
+                <button type="button" data-subject="Accounting" data-services="assignments,projects,writing">Accounting</button>
+                <button type="button" data-subject="Economics" data-services="assignments,projects,writing">Economics</button>
+              </div>
+            </details>
+            <details open data-discipline="humanities">
+              <summary>Humanities & Social Sciences <span>+</span></summary>
+              <div class="subject-buttons">
+                <button type="button" data-subject="English" data-services="assignments,writing,exam">English</button>
+                <button type="button" data-subject="Literature" data-services="assignments,writing,exam">Literature</button>
+                <button type="button" data-subject="History" data-services="assignments,writing,dissertation">History</button>
+                <button type="button" data-subject="Sociology" data-services="assignments,writing,dissertation">Sociology</button>
+                <button type="button" data-subject="Philosophy" data-services="assignments,writing,exam">Philosophy</button>
+                <button type="button" data-subject="Political Science" data-services="assignments,writing,dissertation">Political Science</button>
+              </div>
+            </details>
+            <details open data-discipline="science">
+              <summary>Science & Technology <span>+</span></summary>
+              <div class="subject-buttons">
+                <button type="button" data-subject="Computer Science" data-services="projects,assignments,exam">Computer Science</button>
+                <button type="button" data-subject="Engineering" data-services="projects,assignments,presentations">Engineering</button>
+                <button type="button" data-subject="Mathematics" data-services="assignments,exam,projects">Mathematics</button>
+                <button type="button" data-subject="Statistics" data-services="assignments,projects,dissertation">Statistics</button>
+                <button type="button" data-subject="Data Science" data-services="projects,assignments,dissertation">Data Science</button>
+                <button type="button" data-subject="Environmental Science" data-services="assignments,dissertation,writing">Environmental Science</button>
+              </div>
+            </details>
+            <details open data-discipline="health">
+              <summary>Health & Education <span>+</span></summary>
+              <div class="subject-buttons">
+                <button type="button" data-subject="Nursing" data-services="assignments,writing,exam">Nursing</button>
+                <button type="button" data-subject="Medicine" data-services="assignments,writing,exam">Medicine</button>
+                <button type="button" data-subject="Psychology" data-services="assignments,writing,dissertation">Psychology</button>
+                <button type="button" data-subject="Healthcare" data-services="assignments,writing,exam">Healthcare</button>
+                <button type="button" data-subject="Education" data-services="assignments,writing,dissertation">Education</button>
+              </div>
+            </details>
+          </div>
+          <aside class="subject-results" id="subject-results">
+            <span>RELEVANT SERVICES</span>
+            <h2>Select a subject to see relevant support.</h2>
+            <p>Subject support is confirmed after reviewing your brief, academic level and current requirements.</p>
+            <div id="service-results"></div>
+          </aside>
+        </div>
+        <div class="subject-missing">
+          <div><p class="kicker">Can't find your subject?</p><h2>Tell us what you are studying.</h2><p>Send your subject, academic level and brief. We will confirm whether KGE can support it before any work begins.</p></div>
+          <a class="button button-primary" href="contact.html">Enquire about your subject <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
+</body>
+</html>
