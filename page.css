@@ -163,3 +163,56 @@
   .about-values { grid-template-columns: 1fr; }
   .contact-page-form { padding: 26px 20px; }
 }
+
+/* International enquiry fields */
+:is(.contact-page-form, .student-inquiry-form),
+:is(.contact-page-form, .student-inquiry-form) :is(label, select, input, .form-row) {
+  min-width: 0;
+}
+:is(.contact-page-form, .student-inquiry-form) .currency-help {
+  font-size: 12px;
+  font-weight: 400;
+  margin: -6px 0 0;
+  color: #46566a;
+}
+:is(.contact-page-form, .student-inquiry-form) select {
+  text-overflow: ellipsis;
+}
+
+.enquiry-page { --night: #03162c; --sun: #efc879; }
+.enquiry-page .site-header { background: var(--night); color: white; backdrop-filter: none; }
+.enquiry-page .brand-name { font: 22px Georgia, serif; }
+.enquiry-page .brand-name small { color: #ffe2aa; }
+.enquiry-page .menu-button span { background: white; }
+.enquiry-page .nav-cta { background: var(--sun); color: var(--night); }
+.enquiry-page .page-shell {
+  background: linear-gradient(var(--night) 380px, #faf7ef 380px);
+  padding: clamp(32px,5vw,75px) 0;
+}
+.enquiry-page .contact-page-grid { grid-template-columns: 1fr 1.1fr; gap: 6%; }
+.enquiry-intro { color: white; padding-bottom: 30px; }
+.enquiry-intro .kicker { color: var(--sun); margin-bottom: 14px; }
+.enquiry-intro h1 { font: 400 clamp(44px,4.6vw,72px)/1 Georgia,serif; letter-spacing: -.04em; }
+.enquiry-intro p:last-of-type { max-width: 430px; color: #e0e7ee; }
+.enquiry-intro a { display: none; }
+.enquiry-photo { display: block; width: 100%; height: auto; border-radius: 14px; border-bottom: 3px solid var(--sun); }
+.enquiry-page .contact-page-links { margin-top: 24px; }
+.enquiry-page .contact-page-links span { color: #78531a; }
+.enquiry-page .contact-page-form { border-top: 4px solid var(--sun); }
+.enquiry-page .contact-page-form h2 { font: 36px/1.1 Georgia,serif; letter-spacing: -.025em; }
+.enquiry-page .contact-page-form label { font-size: 13px; }
+.enquiry-page .contact-page-form :is(input,select,textarea) { font-weight: 400; font-size: 16px; }
+.enquiry-page .contact-page-form small { font-size: 12px; }
+@media (max-width: 980px) {
+  .enquiry-page nav { background: var(--night); overflow-y: auto; }
+}
+@media (max-width: 800px) {
+  .enquiry-page .contact-page-grid { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .enquiry-page .brand-name { font-size: 19px; }
+  .enquiry-page .brand-name small { font-size: 7px; }
+  .enquiry-page .page-shell { background: linear-gradient(var(--night) 320px, #faf7ef 320px); }
+  .enquiry-intro a { display: inline-block; color: var(--sun); font-weight: 600; }
+  .enquiry-photo { max-height: 310px; object-fit: cover; object-position: 50% 30%; }
+  .enquiry-page .contact-page-links a { gap: 6px; padding: 12px 0; }
+  .enquiry-page .contact-page-links { margin-top: 12px; }
+}

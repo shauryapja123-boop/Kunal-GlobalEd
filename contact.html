@@ -9,16 +9,22 @@
   <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="page.css">
+  <script src="enquiry.js" defer></script>
   <script src="script.js" defer></script>
 </head>
-<body>
-  <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>  <nav id="nav" aria-label="Main navigation"><a href="about.html">About</a><a href="index.html#services">Services</a><a href="index.html#approach">How it works</a><a href="contact.html">Contact</a><a href="login.html">Student login</a><a class="nav-cta" href="#contact-form">Start a conversation <span>↗</span></a></nav></div></header>
+<body class="enquiry-page">
+  <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>  <nav id="nav" aria-label="Main navigation"><a href="about.html">About</a><a href="index.html#services">Services</a><a href="index.html#approach">How it works</a><a href="contact.html">Contact</a><a href="login.html">Student login</a><a class="nav-cta" href="#contact-enquiry">Start a conversation <span>↗</span></a></nav></div></header>
   <main>
-    <section class="page-hero"><div class="wrap"><p class="kicker">Contact us</p><h1>Start with a clear conversation.</h1><p>Share your academic needs, location and preferred currency. We will discuss a suitable next step and timeline.</p></div></section>
     <section class="page-shell" id="contact-form">
       <div class="wrap contact-page-grid">
         <div class="contact-page-copy">
-          <p class="kicker">KGE contact</p><h2>We’re ready to understand your brief.</h2><p>Use WhatsApp for a quick conversation, email for written enquiries, or complete the form to prepare a structured message.</p>
+          <div class="enquiry-intro">
+            <p class="kicker">Student support</p>
+            <h1>How can we help?</h1>
+            <p>Tell us what you’re working on and where you’re stuck. We’ll discuss your options and timeline.</p>
+            <a href="#contact-enquiry">Start your enquiry ↓</a>
+          </div>
+          <img class="enquiry-photo" src="assets/campus-enquiry.jpg" width="960" height="640" alt="Student checking her phone while studying on campus" fetchpriority="high">
           <div class="contact-page-links">
             <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt="WhatsApp"></span><b>+91 95300 54349 ↗</b></a>
             <a href="tel:+919530054349"><span>Phone</span><b>+91 95300 54349 ↗</b></a>
@@ -26,17 +32,35 @@
           </div>
         </div>
         <form id="contact-enquiry" class="contact-page-form">
-          <h2>Prepare your enquiry</h2><p>Complete the fields and continue on WhatsApp.</p>
+          <h2>Academic enquiry</h2><p>Tell us about your studies, then review and send your message on WhatsApp.</p>
           <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
-          <div class="form-row"><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="+91"></label></div>
-          <div class="form-row"><label>Country / region<select name="country" required><option value="">Select country</option><option>United States</option><option>England / United Kingdom</option><option>Canada</option><option>Australia</option><option>New Zealand</option><option>Kazakhstan</option><option>United Arab Emirates</option><option>India</option><option>Other</option></select></label><label>Preferred currency<select name="currency" required><option value="">Select currency</option><option value="USD">USD — US Dollar</option><option value="GBP">GBP — British Pound</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="NZD">NZD — New Zealand Dollar</option><option value="KZT">KZT — Kazakhstani Tenge</option><option value="AED">AED — UAE Dirham</option><option value="INR">INR — Indian Rupee</option></select></label></div>
+          <div class="form-row"><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="Include country code"></label></div>
+          <label>Country of residence
+            <select name="country" required autocomplete="country-name"><option value="">Select your country</option></select>
+          </label>
+          <label>Preferred currency
+            <select name="currency" required><option value="">Select currency</option></select>
+          </label>
+          <p class="currency-help">We suggest your local currency. You can change it before sending.</p>
+          <label>Study destination (optional)
+            <input name="destination" list="destinations" placeholder="Where are you studying?">
+          </label>
+          <datalist id="destinations"></datalist>
+          <label>Academic subject
+            <input name="subject" required list="academic-subjects" placeholder="Choose or type a subject">
+          </label>
+          <datalist id="academic-subjects">
+            <option>Accounting</option><option>Business</option><option>Computer Science</option>
+            <option>Engineering</option><option>Finance</option><option>Information Technology</option>
+            <option>Law</option><option>Marketing</option><option>Nursing</option><option>Psychology</option>
+          </datalist>
           <label>Preferred time zone<select name="timezone" required><option value="">Select time zone</option><option>UTC / GMT</option><option>US Eastern</option><option>US Pacific</option><option>UK / Ireland</option><option>Australia</option><option>New Zealand</option><option>India</option><option>Other</option></select></label>
           <label>Academic level<select name="level" required><option value="">Select level</option><option>Undergraduate</option><option>Postgraduate</option><option>Doctoral / Thesis</option><option>Other</option></select></label>
-          <label>Support needed<select name="support" required><option value="">Choose a service</option><option>Assignments</option><option>Projects</option><option>Dissertations & thesis</option><option>Presentations</option><option>Exam preparation</option><option>Writing & editing</option><option>Other</option></select></label>
+          <label>Service required<select name="support" required><option value="">Choose a service</option><option>Assignments</option><option>Projects</option><option>Research guidance</option><option>Proofreading</option><option>Dissertations & thesis</option><option>Presentations</option><option>Exam preparation</option><option>Writing & editing</option><option>Other</option></select></label>
           <label>Brief details<textarea name="message" rows="4" placeholder="Task, deadline or where you need clarity"></textarea></label>
           <label class="consent"><input type="checkbox" required> I agree to share these details with KGE via WhatsApp.</label>
           <input class="honeypot" name="website" autocomplete="off" tabindex="-1" aria-hidden="true">
-          <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue <span>↗</span></button>
+          <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue to WhatsApp <span>↗</span></button>
           <small>Your details are not stored by this website.</small>
         </form>
       </div>

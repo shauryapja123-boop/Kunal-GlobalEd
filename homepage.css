@@ -1,4 +1,65 @@
 .homepage { --night: #03162c; --sun: #efc879; }
+.student-trust {
+  padding: clamp(54px, 7vw, 110px) 0;
+  background: #faf7ef;
+  color: var(--night);
+}
+.trust-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  align-items: center;
+  gap: clamp(36px, 6vw, 96px);
+}
+.trust-label {
+  margin: 0 0 18px;
+  color: #825918;
+  font: 700 11px/1.5 Inter, sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.student-trust h2 { font-size: clamp(34px, 3.5vw, 54px); }
+.student-trust h2 span {
+  display: block;
+  font-size: clamp(76px, 8vw, 122px);
+  letter-spacing: -.055em;
+  color: #94691f;
+}
+.trust-copy { margin: 22px 0; color: #37465a; line-height: 1.75; }
+.student-trust a { display: inline-flex; padding: 14px 20px; background: var(--night); color: white; font-size: 14px; font-weight: 600; border-radius: 6px; }
+.student-trust a:hover { background: #163552; }
+.student-trust a span { color: var(--sun); }
+.student-trust a span { margin-left: 10px; }
+.study-story {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 18px 55px #15264010;
+  font-size: 15px;
+}
+.study-story img { display: block; width: 100%; height: auto; }
+.feedback-sample[open] { padding-bottom: 24px; }
+.feedback-sample > :not(summary) { margin-inline: 6%; }
+.study-story .feedback-sample > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px 6%; background: var(--night); color: white; border-top: 2px solid var(--sun);
+}
+.feedback-sample > summary::after { content: "+"; color: var(--sun); font: 26px/1 Georgia,serif; }
+.feedback-sample[open] > summary::after { content: "−"; }
+.feedback-sample[open] > summary { margin-bottom: 24px; }
+.feedback-sample h3 { font: 400 clamp(25px, 2.3vw, 34px)/1.15 Georgia, serif; }
+.feedback-sample blockquote {
+  margin: 22px 0;
+  padding: 16px 20px;
+  background: #f7f5f0;
+  border-left: 3px solid var(--gold);
+  font: italic 20px/1.5 Georgia, serif;
+}
+.feedback-sample mark { background: #ffe3a4; color: inherit; }
+.feedback-sample strong { display: block; margin-bottom: 4px; }
+.feedback-sample summary { border-top: 1px solid var(--line); padding-top: 16px; font-weight: 600; color: #805718; }
+@media (max-width: 800px) {
+  .trust-layout { grid-template-columns: minmax(0,1fr); }
+}
 .homepage .site-header {
   position: absolute; width: 100%; background: transparent; color: white;
   border: 0; backdrop-filter: none;

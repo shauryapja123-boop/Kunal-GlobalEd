@@ -342,3 +342,9 @@
     padding: 28px 20px;
   }
 }
+
+@media (max-width: 360px) {
+  .login-panel, .login-visual { padding-inline: 14px; min-width: 0; }
+  .login-card { min-width: 0; padding-inline: 14px; }
+  .student-inquiry-form .button { padding-inline: 8px; gap: 6px; }
+}

@@ -64,11 +64,13 @@ function handleEnquiry(form) {
       `Name: ${data.get('name')}`,
       `Email: ${data.get('email')}`,
       `Phone: ${data.get('phone')}`,
-      `Country / region: ${data.get('country') || 'Not provided'}`,
+      `Country of residence: ${data.get('country') || 'Not provided'}`,
       `Preferred currency: ${data.get('currency') || 'Not provided'}`,
-      `Preferred time zone: ${data.get('timezone') || 'Not provided'}`,
+      ...(data.get('timezone') ? [`Preferred time zone: ${data.get('timezone')}`] : []),
+      ...(data.get('destination') ? [`Study destination: ${data.get('destination')}`] : []),
+      `Academic subject: ${data.get('subject')}`,
       `Academic level: ${data.get('level')}`,
-      `Support needed: ${data.get('support')}`,
+      `Service required: ${data.get('support')}`,
       `Brief details: ${data.get('message') || 'Not provided'}`
     ].join('\n');
 
