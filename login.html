@@ -16,13 +16,17 @@
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
-      <button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="brand" href="index.html#home" aria-label="Kunal GlobalEd home">
+        <img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo">
+        <span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span>
+      </a>
+      <button id="menu" aria-controls="nav" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       <nav id="nav" aria-label="Main navigation">
         <a href="about.html">About</a>
         <a href="index.html#services">Services</a>
-        <a href="contact.html">Contact</a>
-        <a class="nav-cta" href="contact.html">Start a conversation <span>↗</span></a>
+        <a href="subjects.html">Subjects</a>
       </nav>
     </div>
   </header>
@@ -103,7 +107,7 @@
             <label>Brief details<textarea name="message" rows="3" placeholder="Task, deadline or where you need clarity"></textarea></label>
             <label class="consent"><input type="checkbox" required> I agree to share these details with KGE via WhatsApp.</label>
             <input class="honeypot" name="website" autocomplete="off" tabindex="-1" aria-hidden="true">
-            <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue to WhatsApp <span>↗</span></button>
+            <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue to WhatsApp</button>
           </form>
         </details>
         <a class="login-whatsapp" href="https://wa.me/919530054349" target="_blank" rel="noopener">

@@ -13,7 +13,22 @@
   <script src="script.js" defer></script>
 </head>
 <body class="enquiry-page">
-  <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>  <nav id="nav" aria-label="Main navigation"><a href="about.html">About</a><a href="index.html#services">Services</a><a href="index.html#approach">How it works</a><a href="contact.html">Contact</a><a href="login.html">Student login</a><a class="nav-cta" href="#contact-enquiry">Start a conversation <span>↗</span></a></nav></div></header>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html#home" aria-label="Kunal GlobalEd home">
+        <img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo">
+        <span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span>
+      </a>
+      <button id="menu" aria-controls="nav" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="subjects.html">Subjects</a>
+      </nav>
+    </div>
+  </header>
   <main>
     <section class="page-shell" id="contact-form">
       <div class="wrap contact-page-grid">
@@ -26,9 +41,10 @@
           </div>
           <img class="enquiry-photo" src="assets/campus-enquiry.jpg" width="960" height="640" alt="Student checking her phone while studying on campus" fetchpriority="high">
           <div class="contact-page-links">
-            <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt="WhatsApp"></span><b>+91 95300 54349 ↗</b></a>
-            <a href="tel:+919530054349"><span>Phone</span><b>+91 95300 54349 ↗</b></a>
-            <a href="mailto:kunalglobaled@gmail.com"><span>Email</span><b>kunalglobaled@gmail.com ↗</b></a>
+            <a href="login.html"><span>Students</span><b>Student login &nearr;</b></a>
+            <a href="https://wa.me/919530054349" target="_blank" rel="noopener"><span><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt="WhatsApp"></span><b>+91 95300 54349</b></a>
+            <a href="tel:+919530054349"><span><img class="app-icon" src="assets/phone.svg" alt="Phone" width="22" height="22"></span><b>+91 95300 54349</b></a>
+            <a href="mailto:kunalglobaled@gmail.com"><span><img class="app-icon" src="assets/email.svg" alt="Email" width="22" height="22"></span><b>kunalglobaled@gmail.com</b></a>
           </div>
         </div>
         <form id="contact-enquiry" class="contact-page-form">
@@ -60,12 +76,12 @@
           <label>Brief details<textarea name="message" rows="4" placeholder="Task, deadline or where you need clarity"></textarea></label>
           <label class="consent"><input type="checkbox" required> I agree to share these details with KGE via WhatsApp.</label>
           <input class="honeypot" name="website" autocomplete="off" tabindex="-1" aria-hidden="true">
-          <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue to WhatsApp <span>↗</span></button>
+          <button class="button button-primary" type="submit"><img class="whatsapp-icon" src="assets/whatsapp-logo.svg" alt=""> Continue to WhatsApp</button>
           <small>Your details are not stored by this website.</small>
         </form>
       </div>
     </section>
   </main>
-  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
+  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener"><img class="app-icon" src="assets/instagram.svg" alt="" width="22" height="22">Instagram</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/linkedin.svg" alt="" width="22" height="22">LinkedIn</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/telegram.svg" alt="" width="22" height="22">Telegram</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
 </body>
 </html>

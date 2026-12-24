@@ -8,56 +8,119 @@
   <title>About Kunal GlobalEd | Learning-First Academic Support</title>
   <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="about.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a>
-      <button id="menu" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a class="brand" href="index.html#home" aria-label="Kunal GlobalEd home">
+        <img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo">
+        <span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span>
+      </a>
+      <button id="menu" aria-controls="nav" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       <nav id="nav" aria-label="Main navigation">
-        <a href="about.html">About</a><a href="index.html#services">Services</a><a href="index.html#approach">How it works</a><a href="contact.html">Contact</a>
-        <a class="nav-cta" href="contact.html">Start a conversation <span>↗</span></a>
+        <a aria-current="page" href="about.html">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="subjects.html">Subjects</a>
       </nav>
     </div>
   </header>
-  <main>
-    <section class="page-hero">
+  <main class="about">
+    <section class="library">
+      <img src="assets/about-library.jpg" alt="Four students working together around a laptop in a library" fetchpriority="high">
       <div class="wrap">
-        <p class="kicker">About KGE</p>
-        <h1>Academic support built around the student.</h1>
-        <p>We help learners navigate modern academic expectations with clarity, structure and responsible guidance.</p>
+        <p class="overline">About Kunal GlobalEd</p>
+        <h1>Empowering Students <em>Beyond Boundaries.</em></h1>
+        <p>Personalised academic guidance for students finding their way through coursework, research and international education.</p>
+        <p class="motto">Beyond Learning. Beyond Limits.</p>
+        <a class="button" href="#who">Explore Our Approach <span aria-hidden="true">→</span></a>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#cea966" d="M0 45C270 45 404 -38 704 24S1120 6 1440 24V70H0Z"/>
+        <path fill="white" d="M0 57C270 46 405 -36 704 26S1120 7 1440 25V70H0Z"/>
+      </svg>
+    </section>
+
+    <section id="who" class="wrap who">
+      <h2>Who We Are</h2>
+      <p>Kunal GlobalEd (KGE) supports students in the UK, the US, Canada, Australia, New Zealand and beyond. We help you interpret assignment briefs, plan research and revise your writing. You bring your questions and ideas. We help you decide what to do next and explain why.</p>
+    </section>
+
+    <section class="wrap values">
+      <h2>Our Core Values</h2>
+      <div class="tiles">
+        <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21v-2a7 6 0 0 1 14 0v2M9 3a4 4 0 1 0 .01 0M16 4a4 4 0 0 1 0 8m2 2q5 1 5 7"/></svg>
+          <div><h3>Student-Centred</h3><p>We start with your subject, your level of study and the part of the task you find most difficult.</p></div>
+        </article>
+        <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v19m-6 0h12M3 6l9-2 9 2M5 6l-4 9h8zM19 6l-4 9h8z"/></svg>
+          <div><h3>Integrity-Led</h3><p>We explain our feedback so you can make your own decisions and submit work you can defend.</p></div>
+        </article>
+        <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M2 12h20M12 2Q3 12 12 22Q21 12 12 2"/></svg>
+          <div><h3>Globally Minded</h3><p>We use your course guidelines to understand how your university expects you to write and cite sources.</p></div>
+        </article>
       </div>
     </section>
-    <section class="page-shell">
+
+    <section class="responsibility">
       <div class="wrap">
-        <div class="about-intro">
-          <div>
-            <p class="kicker">Our story</p>
-            <h2>Learning should create understanding—not confusion.</h2>
-            <p>Kunal GlobalEd was created to help students make sense of academic briefs, organise their ideas and build confidence in their own work. Our approach combines practical guidance, structured feedback and a clear respect for academic integrity.</p>
-            <p>We support students globally across disciplines and academic levels, with a focus on transparent communication and achievable next steps.</p>
-          </div>
-          <aside class="founder-card">
-            <span>Founder-led approach</span>
-            <h2>A personal commitment to clearer learning.</h2>
-            <p>KGE is guided by a founder's belief that strong academic support should develop understanding, not replace a student's own effort or responsibility.</p>
-            <p>The verified founder biography and profile will be added when the official details are supplied.</p>
-          </aside>
+        <div>
+          <p class="overline">Trust &amp; transparency</p>
+          <h2>Your Trust. <em>Our Responsibility.</em></h2>
+          <a href="terms.html">Read our terms →</a>
         </div>
-        <div class="mission-grid">
-          <article><span>OUR MISSION</span><h2>Make academic progress clearer, more structured and more independent.</h2><p>Provide practical guidance that helps students understand requirements and strengthen their own capabilities.</p></article>
-          <article><span>OUR VISION</span><h2>A global community of confident, responsible and capable learners.</h2><p>Support diverse students with respectful communication, clear scope and high standards of integrity.</p></article>
+        <div class="promises">
+          <h3>Clear costs and timelines</h3>
+          <p>Before you agree, we discuss the scope, fee and timeline. Review our <a href="refund.html">cancellation and refund policy</a> before booking.</p>
+          <h3>Control over what you share</h3>
+          <p>You can review your enquiry before sending it on WhatsApp. Leave out student IDs and passwords. See our <a href="privacy.html">privacy policy</a>.</p>
+          <h3>Honest academic guidance</h3>
+          <p>We offer feedback and coaching. Your work stays yours, and your institution determines your marks. Read our <a href="academic-integrity.html">academic integrity guidelines</a>.</p>
         </div>
-        <div class="about-values">
-          <article><span>01</span><h3>Learning-first</h3><p>We prioritise understanding, independent skills and responsible academic practice.</p></article>
-          <article><span>02</span><h3>Student-focused</h3><p>Every conversation starts with the student's brief, goals and current starting point.</p></article>
-          <article><span>03</span><h3>Globally aware</h3><p>Our guidance is designed for diverse academic systems, cultures and expectations.</p></article>
-        </div>
+      </div>
+    </section>
+
+    <section class="wrap purpose">
+      <h2>Our Mission &amp; Vision</h2>
+      <div class="tiles">
+        <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 10a9 9 0 1 1-7-7M17 12a5 5 0 1 1-5-5m0 5L22 2m-5 5V3l3-2v3h3l-3 3z"/></svg>
+          <div><h3>Our Mission</h3><p>Make academic guidance accessible to international students, with practical advice they can use on their next draft, presentation or exam.</p></div>
+        </article>
+        <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12Q12-4 23 12Q12 28 1 12ZM16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0"/></svg>
+          <div><h3>Our Vision</h3><p>A world where students can move between education systems with the confidence to ask questions, evaluate evidence and express their own ideas.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap reasons">
+      <h2>Why Choose KGE?</h2>
+      <ol>
+        <li><h3>Your brief first</h3><p>Turn marking criteria into a checklist you can use.</p></li>
+        <li><h3>Subject focus</h3><p>Find guidance that fits your <a href="subjects.html">discipline</a>.</p></li>
+        <li><h3>Practical feedback</h3><p>See where a claim needs stronger evidence.</p></li>
+        <li><h3>Flexible planning</h3><p>Discuss your time zone, deadline and priorities.</p></li>
+        <li><h3>Lasting skills</h3><p>Take a revision strategy into your next assignment.</p></li>
+      </ol>
+    </section>
+
+    <section class="stories" id="testimonials">
+      <div class="wrap">
+        <h2>Real Students. Genuine Experiences.</h2>
+        <p>Have you worked with KGE? Tell us what you were working on, what helped and what we could improve. We’ll ask your permission before publishing your words.</p>
+        <a href="mailto:kunalglobaled@gmail.com?subject=My%20KGE%20experience"><img class="app-icon" src="assets/email.svg" alt="" width="22" height="22">Share your experience</a>
+      </div>
+    </section>
+
+    <section class="invitation">
+      <div class="wrap">
+        <h2>Your Academic Journey Deserves the Right Support.</h2>
+        <p>Share your subject, deadline and the question you want to tackle first.</p>
+        <a class="button" href="contact.html#contact-enquiry">Speak With Our Team <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
-  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener">Telegram ↗</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
+  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener"><img class="app-icon" src="assets/instagram.svg" alt="" width="22" height="22">Instagram</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/linkedin.svg" alt="" width="22" height="22">LinkedIn</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/telegram.svg" alt="" width="22" height="22">Telegram</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
 </body>
 </html>

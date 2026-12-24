@@ -1,25 +1,36 @@
 const menu = document.querySelector('#menu');
 const nav = document.querySelector('#nav');
 
-menu.addEventListener('click', () => {
-  const isOpen = nav.classList.toggle('open');
-  menu.setAttribute('aria-expanded', String(isOpen));
-  document.body.classList.toggle('menu-open', isOpen);
-});
+function setMenuOpen(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+  document.body.classList.toggle('menu-open', open);
+}
 
-nav.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('menu-open');
-  });
+menu.addEventListener('click', () => setMenuOpen(!nav.classList.contains('open')));
+nav.addEventListener('click', event => {
+  if (event.target.closest('a')) setMenuOpen(false);
 });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    setMenuOpen(false);
+    menu.focus();
+  }
+});
+window.matchMedia('(max-width: 980px)').addEventListener('change', () => setMenuOpen(false));
+
+const homeHeader = document.querySelector('.homepage .site-header');
+if (homeHeader) {
+  const updateHeader = () => homeHeader.classList.toggle('scrolled', window.scrollY > 24);
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+}
 
 const yearElement = document.querySelector('#year');
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 document.querySelectorAll(
-  '.proof-grid article, .section-heading, .university-grid article, .service-card, .coverage-grid article, .field-cloud a, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
+  '.proof-grid article, .section-heading, .service-card, .coverage-grid article, .field-cloud a, .process-grid article, .commitment-list article, .audience-grid article, .faq-grid > div, .contact-grid > div, .enquiry-form'
 ).forEach((element) => element.classList.add('reveal'));
 
 const revealObserver = new IntersectionObserver((entries) => {
@@ -32,20 +43,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
-
-const universityFilters = document.querySelectorAll('.university-filters button');
-const universityCards = document.querySelectorAll('.university-grid article');
-
-universityFilters.forEach((button) => {
-  button.addEventListener('click', () => {
-    const country = button.dataset.country;
-    universityFilters.forEach((item) => item.classList.remove('active'));
-    button.classList.add('active');
-    universityCards.forEach((card) => {
-      card.classList.toggle('hidden', country !== 'all' && card.dataset.country !== country);
-    });
-  });
-});
 
 function openWhatsApp(message) {
   window.location.href = `https://wa.me/919530054349?text=${encodeURIComponent(message)}`;
