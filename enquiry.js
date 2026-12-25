@@ -40,3 +40,10 @@ function configureMarkets(form) {
 }
 
 document.querySelectorAll('#contact-enquiry, #student-inquiry').forEach(configureMarkets);
+
+const requestedService = new URLSearchParams(location.search).get('service');
+if (requestedService) {
+  const support = document.querySelector('#contact-enquiry select[name="support"]');
+  const choice = support && [...support.options].find(option => option.dataset.service === requestedService);
+  if (choice) choice.selected = true;
+}

@@ -29,7 +29,7 @@
       </button>
       <nav id="nav" aria-label="Main navigation">
         <a href="about.html">About</a>
-        <a href="subjects.html#subject-results">Services</a>
+        <a href="services.html">Services</a>
         <a aria-current="page" href="subjects.html">Subjects</a>
       </nav>
     </div>
@@ -54,12 +54,12 @@
             <details open data-discipline="business">
               <summary>Business & Management <span>+</span></summary>
               <div class="subject-buttons">
-                <button type="button" data-subject="Business" data-services="assignments,projects,writing">Business</button>
-                <button type="button" data-subject="Management" data-services="assignments,projects,writing">Management</button>
+                <button type="button" data-subject="Business" data-services="assignments,tutoring,writing">Business</button>
+                <button type="button" data-subject="Management" data-services="assignments,tutoring,writing">Management</button>
                 <button type="button" data-subject="Marketing" data-services="assignments,presentations,writing">Marketing</button>
-                <button type="button" data-subject="Finance" data-services="assignments,projects,writing">Finance</button>
-                <button type="button" data-subject="Accounting" data-services="assignments,projects,writing">Accounting</button>
-                <button type="button" data-subject="Economics" data-services="assignments,projects,writing">Economics</button>
+                <button type="button" data-subject="Finance" data-services="assignments,tutoring,writing">Finance</button>
+                <button type="button" data-subject="Accounting" data-services="assignments,tutoring,writing">Accounting</button>
+                <button type="button" data-subject="Economics" data-services="assignments,tutoring,writing">Economics</button>
               </div>
             </details>
             <details open data-discipline="humanities">
@@ -76,11 +76,11 @@
             <details open data-discipline="science">
               <summary>Science & Technology <span>+</span></summary>
               <div class="subject-buttons">
-                <button type="button" data-subject="Computer Science" data-services="projects,assignments,exam">Computer Science</button>
-                <button type="button" data-subject="Engineering" data-services="projects,assignments,presentations">Engineering</button>
-                <button type="button" data-subject="Mathematics" data-services="assignments,exam,projects">Mathematics</button>
-                <button type="button" data-subject="Statistics" data-services="assignments,projects,dissertation">Statistics</button>
-                <button type="button" data-subject="Data Science" data-services="projects,assignments,dissertation">Data Science</button>
+                <button type="button" data-subject="Computer Science" data-services="tutoring,assignments,exam">Computer Science</button>
+                <button type="button" data-subject="Engineering" data-services="tutoring,assignments,presentations">Engineering</button>
+                <button type="button" data-subject="Mathematics" data-services="assignments,exam,tutoring">Mathematics</button>
+                <button type="button" data-subject="Statistics" data-services="assignments,tutoring,dissertation">Statistics</button>
+                <button type="button" data-subject="Data Science" data-services="tutoring,assignments,dissertation">Data Science</button>
                 <button type="button" data-subject="Environmental Science" data-services="assignments,dissertation,writing">Environmental Science</button>
               </div>
             </details>
@@ -100,13 +100,18 @@
             <h2>Explore our services</h2>
             <p>Choose a service below or select a subject to narrow the list.</p>
             <div id="service-results">
-              <a href="assignment-help.html">Assignments &amp; academic writing<span aria-hidden="true">&rarr;</span></a>
-              <a href="project-help.html">Projects &amp; technical guidance<span aria-hidden="true">&rarr;</span></a>
-              <a href="dissertation-thesis-help.html">Dissertations &amp; thesis<span aria-hidden="true">&rarr;</span></a>
-              <a href="presentation-help.html">Presentations &amp; slides<span aria-hidden="true">&rarr;</span></a>
-              <a href="exam-preparation.html">Exam preparation<span aria-hidden="true">&rarr;</span></a>
-              <a href="writing-editing.html">Writing &amp; editing<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="assignments" href="services.html#assignments">Assignments &amp; Coursework<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="dissertation" href="services.html#dissertation">Dissertation &amp; Thesis<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="research" href="services.html#research">Research &amp; Methodology<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="tutoring" href="services.html#tutoring">Online Tutoring<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="exam" href="services.html#exam">Exam &amp; Study Preparation<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="writing" href="services.html#writing">Proofreading &amp; Academic Editing<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="originality" href="services.html#originality">Plagiarism &amp; Originality Review<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="ai" href="services.html#ai">AI Literacy &amp; Writing Review<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="presentations" href="services.html#presentations">Presentations &amp; Reports<span aria-hidden="true">&rarr;</span></a>
+              <a data-service="skills" href="services.html#skills">Academic Skills Development<span aria-hidden="true">&rarr;</span></a>
             </div>
+            <a class="catalogue-link" href="services.html">Compare all services &rarr;</a>
           </aside>
         </div>
         <div class="subject-missing">

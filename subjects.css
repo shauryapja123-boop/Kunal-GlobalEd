@@ -150,6 +150,12 @@
   font-weight: 800;
 }
 
+#service-results a[hidden] { display: none; }
+.subject-results .catalogue-link { display: inline-block; color: #ffdb94; margin-top: 18px; font-size: 14px; }
+@media (min-width: 801px) {
+  .subject-results { max-height: calc(100dvh - 140px); overflow-y: auto; }
+}
+
 .subject-missing {
   display: grid;
   grid-template-columns: 1fr auto;

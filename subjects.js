@@ -1,12 +1,3 @@
-const serviceMap = {
-  assignments: { label: 'Assignments & academic writing', href: 'assignment-help.html' },
-  projects: { label: 'Projects & technical guidance', href: 'project-help.html' },
-  dissertation: { label: 'Dissertations & thesis', href: 'dissertation-thesis-help.html' },
-  presentations: { label: 'Presentations & slides', href: 'presentation-help.html' },
-  exam: { label: 'Exam preparation', href: 'exam-preparation.html' },
-  writing: { label: 'Writing & editing', href: 'writing-editing.html' }
-};
-
 const searchInput = document.querySelector('#subject-search');
 const searchStatus = document.querySelector('#search-status');
 const subjectButtons = [...document.querySelectorAll('.subject-buttons button')];
@@ -14,17 +5,25 @@ const disciplineDetails = [...document.querySelectorAll('.discipline-list detail
 const results = document.querySelector('#subject-results');
 const serviceResults = document.querySelector('#service-results');
 
+const heading = results.querySelector('h2');
+const hint = results.querySelector('p');
+const defaultHeading = heading.textContent;
+const defaultHint = hint.textContent;
+
 function showServices(button) {
-  subjectButtons.forEach((item) => item.classList.remove('selected'));
-  button.classList.add('selected');
-  const subject = button.dataset.subject;
-  const keys = button.dataset.services.split(',');
-  results.querySelector('h2').textContent = `Support for ${subject}`;
-  results.querySelector('p').textContent = 'Relevant KGE services are listed below. Final support capacity is confirmed after reviewing your brief.';
-  serviceResults.innerHTML = keys.map((key) => {
-    const service = serviceMap[key];
-    return `<a href="${service.href}">${service.label}<span>↗</span></a>`;
-  }).join('');
+  subjectButtons.forEach(item => item.classList.toggle('selected', item === button));
+  const keys = new Set(button ? button.dataset.services.split(',') : []);
+  if (keys.has('dissertation')) keys.add('research');
+  if (keys.has('writing')) keys.add('originality');
+  if (keys.has('exam')) keys.add('tutoring');
+  heading.textContent = button ? 'Support for ' + button.dataset.subject : defaultHeading;
+  hint.textContent = button ? 'Select a service to explore what we can cover.' : defaultHint;
+  for (const link of serviceResults.children) {
+    link.hidden = Boolean(button) && !keys.has(link.dataset.service);
+  }
+  if (button && matchMedia('(max-width: 800px)').matches) {
+    results.scrollIntoView({ block: 'start' });
+  }
 }
 
 subjectButtons.forEach((button) => {
@@ -33,6 +32,7 @@ subjectButtons.forEach((button) => {
 
 searchInput.addEventListener('input', () => {
   const query = searchInput.value.trim().toLowerCase();
+  showServices(null);
   let visibleCount = 0;
 
   subjectButtons.forEach((button) => {

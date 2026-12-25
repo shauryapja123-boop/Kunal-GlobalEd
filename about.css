@@ -84,23 +84,20 @@
 .reasons h3 { font-size: 22px; text-wrap: balance; }
 .invitation { text-align: center; padding: 60px 0; }
 .invitation p { max-width: 640px; margin: 20px auto 0; }
-.stories { background: var(--cream); padding: 60px 0; }
-.stories .wrap {
-  max-width: 1060px;
-  padding: clamp(22px, 4vw, 56px);
-  background: white;
-  border: 1px solid #e2ddd3;
-  border-radius: 24px;
-}
-.about .stories h2 { color: #90651d; font: 700 clamp(28px, 3.4vw, 46px)/1.15 "Plus Jakarta Sans", Arial, sans-serif; }
-.story-intro { text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: #505967; }
-.story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 6%; margin: 36px 0 8px; }
-.story-grid svg { display: block; width: 38px; height: 38px; fill: none; stroke: #b38c42; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.about .story-grid h3 { margin-top: 16px; font: 700 clamp(20px, 2vw, 25px)/1.25 "Plus Jakarta Sans", Arial, sans-serif; }
-.story-grid p { color: #465363; margin-top: 8px; }
-@media (max-width: 680px) {
-  .story-grid { grid-template-columns: 1fr; gap: 24px; }
-  .stories .button { gap: 10px; padding-inline: 12px; }
+.stories { padding: 60px 0; color: #111; text-align: center; }
+.stories .wrap { max-width: 920px; }
+.about .stories h2 { font: 700 clamp(27px, 4vw, 46px)/1.2 "Plus Jakarta Sans", Arial, sans-serif; text-wrap: balance; }
+.story-intro, .story-grid p { color: #595959; line-height: 1.45; }
+.story-intro { font-size: clamp(16px, 1.6vw, 20px); text-wrap: balance; }
+.story-stars { margin: 14px 0 22px; color: #b38c42; font-size: 26px; letter-spacing: 1px; }
+.story-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; text-align: left; }
+.story-grid article { background: #f2f2f2; padding: clamp(12px, 2vw, 26px); border-radius: 18px; }
+.story-grid svg { display: block; width: 27px; height: 27px; fill: none; stroke: #b38c42; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.about .story-grid h3 { margin-top: 14px; font: 700 clamp(16px, 3.7vw, 25px)/1.25 "Plus Jakarta Sans", Arial, sans-serif; }
+.story-grid p { margin-top: 10px; font-size: clamp(14px, 3vw, 19px); }
+@media (max-width: 480px) {
+  .story-grid { gap: 8px; }
+  .story-grid article { padding: 14px 9px; }
 }
 .invitation { overflow: hidden; position: relative; }
 .invitation::after,.invitation::before {
