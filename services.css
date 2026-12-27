@@ -1,4 +1,4 @@
-.catalogue { --night: #03162c; --sun: #f1cb83; color: var(--night); background: #faf8f3; }
+.catalogue { --night: #03162c; --sun: #f1cb83; color: var(--night); background: white; }
 .catalogue-intro { position: relative; isolation: isolate; background: var(--night); color: white; }
 .catalogue-intro img {
   position: absolute; inset: 0 0 0 auto; width: 56%; height: 100%; object-fit: cover;
@@ -21,16 +21,40 @@
 .directory-heading { display: flex; align-items: baseline; justify-content: space-between; margin: 42px 0 24px; gap: 8px; flex-wrap: wrap; }
 .catalogue h2 { font: 400 clamp(32px,3.3vw,48px)/1.13 Georgia,serif; letter-spacing: -.035em; }
 .directory-heading span { color: #705123; font-size: 14px; font-weight: 600; }
-.offerings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; align-items: start; }
-.offerings article {
-  background: white; border: 1px solid #e3ded5; border-radius: 18px; padding: clamp(22px,2.4vw,36px);
-  scroll-margin-top: 18px; box-shadow: 0 5px 20px #14243d05;
+.offerings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 42px 28px; align-items: start; }
+.offerings article { scroll-margin-top: 18px; }
+.service-visual {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2.55;
+  background: var(--night);
+  border-radius: 22px;
 }
-.offerings article:target, .offerings article:focus-within { border-color: #bd934f; }
-.service-mark { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.service-visual img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.service-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 30%, #03162cb3),
+    radial-gradient(ellipse 85% 135% at 115% -35%, transparent 73%, #f1cb83ce 73.4%, transparent 73.8%, transparent 78%, #f1cb8380 78.4%, transparent 78.8%);
+}
+.service-info {
+  position: relative;
+  margin: -54px 4% 0;
+  padding: 44px clamp(20px,2.1vw,32px) 22px;
+  background: white;
+  border: 1px solid #e3ded5;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px #14243d10;
+}
+.offerings article:target .service-info, .service-info:focus-within { border-color: #bd934f; }
+.service-mark {
+  position: absolute; inset: -26px 24px auto; display: flex;
+  align-items: flex-end; justify-content: space-between;
+}
 .service-mark svg {
-  width: 52px; height: 52px; padding: 12px; background: #fbf3e2; border-radius: 50%;
-  stroke: #855f20; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round;
+  width: 58px; height: 58px; padding: 12px; background: var(--night); border-radius: 50%;
+  border: 3px solid white; stroke: var(--sun); stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round;
 }
 .service-mark span { font: 22px Georgia,serif; color: #94713a; }
 .offerings h3 { font: bold clamp(24px,2.05vw,32px)/1.2 Georgia,serif; letter-spacing: -.025em; }
@@ -52,7 +76,10 @@
   .catalogue-intro .wrap { margin-top: -5vw; position: relative; padding-block: 0 32px; }
   .catalogue-intro p:last-child { width: auto; font-size: 16px; }
   .catalogue h1 { font-size: 9.4vw; }
-  .offerings { grid-template-columns: 1fr; }
+  .offerings { grid-template-columns: 1fr; gap: 32px; }
+  .service-visual { aspect-ratio: 2.1; }
+  .service-info { margin: -36px 3% 0; }
+  .service-mark { inset-inline: 18px; }
   .filters:not([hidden]) { gap: 7px; }
   .filters button { padding: 10px 12px; font-size: 13px; }
   .directory-heading { margin-top: 30px; }
