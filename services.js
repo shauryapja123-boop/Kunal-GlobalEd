@@ -1,6 +1,14 @@
 const filters = document.querySelector('.filters');
 const offerings = [...document.querySelectorAll('.offerings article')];
 const count = document.querySelector('.directory-heading [role="status"]');
+const chosenTopic = new URLSearchParams(location.search).get('subject');
+if (chosenTopic) {
+  for (const link of document.querySelectorAll('.catalogue a[href^="contact.html"]')) {
+    const url = new URL(link.href);
+    url.searchParams.set('subject', chosenTopic.slice(0, 100));
+    link.href = url.href;
+  }
+}
 
 function filterServices(group) {
   for (const button of filters.querySelectorAll('button')) {

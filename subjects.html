@@ -12,7 +12,6 @@
   <title>Academic Subjects & Services | Kunal GlobalEd</title>
   <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="page.css">
   <link rel="stylesheet" href="subjects.css">
   <script src="script.js" defer></script>
   <script src="subjects.js" defer></script>
@@ -34,92 +33,300 @@
       </nav>
     </div>
   </header>
-  <main>
-    <section class="page-hero">
+  <main class="explorer">
+    <section class="atlas">
       <div class="wrap">
-        <p class="kicker">Subject explorer</p>
-        <h1>Find the right academic support for your subject.</h1>
-        <p>Browse academic disciplines, select a subject and see the relevant KGE learning guidance services.</p>
-      </div>
-    </section>
-    <section class="subject-explorer">
-      <div class="wrap">
-        <div class="subject-search">
-          <label for="subject-search">Search for your subject</label>
-          <input id="subject-search" type="search" placeholder="Try: business, psychology, engineering..." autocomplete="off">
-          <p id="search-status" aria-live="polite">Browse disciplines below or search for a subject.</p>
-        </div>
-        <div class="subject-layout">
-          <div class="discipline-list">
-            <details open data-discipline="business">
-              <summary>Business & Management <span>+</span></summary>
-              <div class="subject-buttons">
-                <button type="button" data-subject="Business" data-services="assignments,tutoring,writing">Business</button>
-                <button type="button" data-subject="Management" data-services="assignments,tutoring,writing">Management</button>
-                <button type="button" data-subject="Marketing" data-services="assignments,presentations,writing">Marketing</button>
-                <button type="button" data-subject="Finance" data-services="assignments,tutoring,writing">Finance</button>
-                <button type="button" data-subject="Accounting" data-services="assignments,tutoring,writing">Accounting</button>
-                <button type="button" data-subject="Economics" data-services="assignments,tutoring,writing">Economics</button>
-              </div>
-            </details>
-            <details open data-discipline="humanities">
-              <summary>Humanities & Social Sciences <span>+</span></summary>
-              <div class="subject-buttons">
-                <button type="button" data-subject="English" data-services="assignments,writing,exam">English</button>
-                <button type="button" data-subject="Literature" data-services="assignments,writing,exam">Literature</button>
-                <button type="button" data-subject="History" data-services="assignments,writing,dissertation">History</button>
-                <button type="button" data-subject="Sociology" data-services="assignments,writing,dissertation">Sociology</button>
-                <button type="button" data-subject="Philosophy" data-services="assignments,writing,exam">Philosophy</button>
-                <button type="button" data-subject="Political Science" data-services="assignments,writing,dissertation">Political Science</button>
-              </div>
-            </details>
-            <details open data-discipline="science">
-              <summary>Science & Technology <span>+</span></summary>
-              <div class="subject-buttons">
-                <button type="button" data-subject="Computer Science" data-services="tutoring,assignments,exam">Computer Science</button>
-                <button type="button" data-subject="Engineering" data-services="tutoring,assignments,presentations">Engineering</button>
-                <button type="button" data-subject="Mathematics" data-services="assignments,exam,tutoring">Mathematics</button>
-                <button type="button" data-subject="Statistics" data-services="assignments,tutoring,dissertation">Statistics</button>
-                <button type="button" data-subject="Data Science" data-services="tutoring,assignments,dissertation">Data Science</button>
-                <button type="button" data-subject="Environmental Science" data-services="assignments,dissertation,writing">Environmental Science</button>
-              </div>
-            </details>
-            <details open data-discipline="health">
-              <summary>Health & Education <span>+</span></summary>
-              <div class="subject-buttons">
-                <button type="button" data-subject="Nursing" data-services="assignments,writing,exam">Nursing</button>
-                <button type="button" data-subject="Medicine" data-services="assignments,writing,exam">Medicine</button>
-                <button type="button" data-subject="Psychology" data-services="assignments,writing,dissertation">Psychology</button>
-                <button type="button" data-subject="Healthcare" data-services="assignments,writing,exam">Healthcare</button>
-                <button type="button" data-subject="Education" data-services="assignments,writing,dissertation">Education</button>
-              </div>
-            </details>
+        <div class="atlas-copy">
+          <p class="kicker">Subject explorer</p>
+          <h1>Find your <em>subject.</em></h1>
+          <p>Explore 86 topics across 12 disciplines. Choose a subject to see how we can help.</p>
+          <div class="finder">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+            <input id="subject-search" type="search" aria-label="Search subjects and disciplines" placeholder="Try Finance, SEO or Civil Engineering" autocomplete="off">
           </div>
-          <aside class="subject-results" id="subject-results">
-            <span>RELEVANT SERVICES</span>
-            <h2>Explore our services</h2>
-            <p>Choose a service below or select a subject to narrow the list.</p>
-            <div id="service-results">
-              <a data-service="assignments" href="services.html#assignments">Assignments &amp; Coursework<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="dissertation" href="services.html#dissertation">Dissertation &amp; Thesis<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="research" href="services.html#research">Research &amp; Methodology<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="tutoring" href="services.html#tutoring">Online Tutoring<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="exam" href="services.html#exam">Exam &amp; Study Preparation<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="writing" href="services.html#writing">Proofreading &amp; Academic Editing<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="originality" href="services.html#originality">Plagiarism &amp; Originality Review<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="ai" href="services.html#ai">AI Literacy &amp; Writing Review<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="presentations" href="services.html#presentations">Presentations &amp; Reports<span aria-hidden="true">&rarr;</span></a>
-              <a data-service="skills" href="services.html#skills">Academic Skills Development<span aria-hidden="true">&rarr;</span></a>
-            </div>
-            <a class="catalogue-link" href="services.html">Compare all services &rarr;</a>
-          </aside>
+          <div class="suggestions" hidden>
+            <span>Try</span>
+            <button>Business</button><button>Psychology</button><button>AI</button><button>Nursing</button>
+          </div>
         </div>
-        <div class="subject-missing">
-          <div><p class="kicker">Can't find your subject?</p><h2>Tell us what you are studying.</h2><p>Send your subject, academic level and brief. We will confirm whether KGE can support it before any work begins.</p></div>
-          <a class="button button-primary" href="contact.html">Enquire about your subject <span>↗</span></a>
-        </div>
+        <svg class="atlas-art" viewBox="0 0 490 350" aria-hidden="true" fill="none">
+          <defs>
+            <radialGradient id="sphere" cx=".3" cy=".3" r=".8"><stop stop-color="#365775"/><stop offset="1" stop-color="#071b35"/></radialGradient>
+            <g id="spark" fill="#ffe4a4"><path d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10"/></g>
+          </defs>
+          <g stroke="#e4bf77">
+            <circle cx="245" cy="175" r="156" stroke-opacity=".35" stroke-dasharray="2 7"/>
+            <ellipse cx="245" cy="175" rx="212" ry="83" transform="rotate(-23 245 175)" opacity=".55"/>
+            <g transform="translate(245 175) rotate(16)">
+              <circle r="120" fill="url(#sphere)"/>
+              <g stroke-opacity=".52">
+                <ellipse rx="46" ry="120"/><ellipse rx="91" ry="120"/>
+                <path d="M0-120V120M-120 0H120M-111-46Q0-13 111-46M-84-86Q0-52 84-86M-111 46Q0 13 111 46M-84 86Q0 52 84 86"/>
+              </g>
+            </g>
+            <path d="M47 240C55 324 412 188 436 94" stroke="#ffdf9c" stroke-width="2"/>
+            <circle cx="83" cy="271" r="6" fill="#edc980"/><circle cx="400" cy="140" r="5" fill="#edc980"/>
+          </g>
+          <use href="#spark" x="95" y="91"/><use href="#spark" x="357" y="49"/><use href="#spark" x="391" y="269"/>
+          <g transform="translate(225 161) rotate(-14)" stroke="#ffdd9a" stroke-width="3" stroke-linejoin="round" fill="#071b35">
+            <path d="M-64 32V-21Q-30-26 0-6Q30-26 64-21V32Q35 28 0 45Q-30 28-64 32Z"/>
+            <path d="M-55 23V-33Q-24-33 0-11Q24-33 55-33V23Q26 23 0 42Q-26 23-55 23ZM0-11V42"/>
+            <path d="M-43-17Q-24-14-12-4M-43-4Q-24-1-12 9M43-17Q24-14 12-4M43-4Q24-1 12 9" stroke-width="2"/>
+          </g>
+        </svg>
       </div>
     </section>
+    <section class="wrap fields" aria-labelledby="fields-title">
+      <div class="fields-heading">
+        <h2 id="fields-title">Browse disciplines</h2>
+        <span id="search-status" role="status">12 disciplines · 86 topics</span>
+        <button id="clear-search" hidden>Clear search</button>
+      </div>
+      <div class="field-list">
+        <article id="business" data-services="assignments presentations research skills">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18v14H3zM8 7V3h8v4M3 12q9 4 18 0m-9 0v4"/></svg>
+              <span>01</span>
+            </div>
+            <h3>Business &amp; Management</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Business%20Strategy#contact-enquiry">Business Strategy</a></li>
+            <li><a href="contact.html?subject=Organisational%20Behaviour#contact-enquiry">Organisational Behaviour</a></li>
+            <li><a href="contact.html?subject=Leadership#contact-enquiry">Leadership</a></li>
+            <li><a href="contact.html?subject=Business%20Management#contact-enquiry">Business Management</a></li>
+            <li><a href="contact.html?subject=Entrepreneurship#contact-enquiry">Entrepreneurship</a></li>
+            <li><a href="contact.html?subject=Project%20Management#contact-enquiry">Project Management</a></li>
+            <li><a href="contact.html?subject=International%20Business#contact-enquiry">International Business</a></li>
+            <li><a href="contact.html?subject=Business%20Analytics#contact-enquiry">Business Analytics</a></li>
+          </ul>
+        </article>
+        <article id="finance" data-services="tutoring assignments exam research">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 17v-5m7 5V9m7 8V5M3 8l6-5 4 2 5-3"/></svg>
+              <span>02</span>
+            </div>
+            <h3>Accounting &amp; Finance</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Financial%20Accounting#contact-enquiry">Financial Accounting</a></li>
+            <li><a href="contact.html?subject=Management%20Accounting#contact-enquiry">Management Accounting</a></li>
+            <li><a href="contact.html?subject=Corporate%20Finance#contact-enquiry">Corporate Finance</a></li>
+            <li><a href="contact.html?subject=Auditing#contact-enquiry">Auditing</a></li>
+            <li><a href="contact.html?subject=Taxation#contact-enquiry">Taxation</a></li>
+            <li><a href="contact.html?subject=Financial%20Management#contact-enquiry">Financial Management</a></li>
+            <li><a href="contact.html?subject=Investment%20Analysis#contact-enquiry">Investment Analysis</a></li>
+            <li><a href="contact.html?subject=Risk%20Management#contact-enquiry">Risk Management</a></li>
+          </ul>
+        </article>
+        <article id="marketing" data-services="assignments research presentations dissertation">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h5l12-6v16L8 14H3zM8 9v5m-3 0 2 7h4l-2-6M23 9v4"/></svg>
+              <span>03</span>
+            </div>
+            <h3>Marketing &amp; Digital Marketing</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Marketing%20Management#contact-enquiry">Marketing Management</a></li>
+            <li><a href="contact.html?subject=Consumer%20Behaviour#contact-enquiry">Consumer Behaviour</a></li>
+            <li><a href="contact.html?subject=Brand%20Management#contact-enquiry">Brand Management</a></li>
+            <li><a href="contact.html?subject=Digital%20Marketing#contact-enquiry">Digital Marketing</a></li>
+            <li><a href="contact.html?subject=Social%20Media%20Marketing#contact-enquiry">Social Media Marketing</a></li>
+            <li><a href="contact.html?subject=Market%20Research#contact-enquiry">Market Research</a></li>
+            <li><a href="contact.html?subject=Advertising#contact-enquiry">Advertising</a></li>
+            <li><a href="contact.html?subject=SEO#contact-enquiry">SEO</a></li>
+          </ul>
+        </article>
+        <article id="computing" data-services="tutoring assignments ai research">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>
+              <span>04</span>
+            </div>
+            <h3>Computer Science &amp; IT</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Programming#contact-enquiry">Programming</a></li>
+            <li><a href="contact.html?subject=Software%20Engineering#contact-enquiry">Software Engineering</a></li>
+            <li><a href="contact.html?subject=Database%20Management#contact-enquiry">Database Management</a></li>
+            <li><a href="contact.html?subject=Cybersecurity#contact-enquiry">Cybersecurity</a></li>
+            <li><a href="contact.html?subject=Networking#contact-enquiry">Networking</a></li>
+            <li><a href="contact.html?subject=Cloud%20Computing#contact-enquiry">Cloud Computing</a></li>
+            <li><a href="contact.html?subject=Artificial%20Intelligence#contact-enquiry">Artificial Intelligence</a></li>
+            <li><a href="contact.html?subject=Data%20Science#contact-enquiry">Data Science</a></li>
+          </ul>
+        </article>
+        <article id="engineering" data-services="tutoring assignments research presentations">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v4M9 7a3 3 0 1 0 6 0 3 3 0 1 0-6 0M10 9 4 22M14 9l6 13M3 12q9 10 18 0"/></svg>
+              <span>05</span>
+            </div>
+            <h3>Engineering &amp; Technology</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Mechanical%20Engineering#contact-enquiry">Mechanical Engineering</a></li>
+            <li><a href="contact.html?subject=Civil%20Engineering#contact-enquiry">Civil Engineering</a></li>
+            <li><a href="contact.html?subject=Electrical%20Engineering#contact-enquiry">Electrical Engineering</a></li>
+            <li><a href="contact.html?subject=Electronics%20Engineering#contact-enquiry">Electronics Engineering</a></li>
+            <li><a href="contact.html?subject=Chemical%20Engineering#contact-enquiry">Chemical Engineering</a></li>
+            <li><a href="contact.html?subject=Industrial%20Engineering#contact-enquiry">Industrial Engineering</a></li>
+            <li><a href="contact.html?subject=Structural%20Engineering#contact-enquiry">Structural Engineering</a></li>
+            <li><a href="contact.html?subject=Automotive%20Engineering#contact-enquiry">Automotive Engineering</a></li>
+          </ul>
+        </article>
+        <article id="health" data-services="assignments research dissertation writing">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21C-8 8 6-2 12 7c6-9 20 1 0 14zM3 12h5l2-3 3 6 2-3h6"/></svg>
+              <span>06</span>
+            </div>
+            <h3>Nursing &amp; Healthcare</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Nursing%20Practice#contact-enquiry">Nursing Practice</a></li>
+            <li><a href="contact.html?subject=Public%20Health#contact-enquiry">Public Health</a></li>
+            <li><a href="contact.html?subject=Healthcare%20Management#contact-enquiry">Healthcare Management</a></li>
+            <li><a href="contact.html?subject=Clinical%20Practice%20Theory#contact-enquiry">Clinical Practice Theory</a></li>
+            <li><a href="contact.html?subject=Health%20Promotion#contact-enquiry">Health Promotion</a></li>
+            <li><a href="contact.html?subject=Healthcare%20Ethics#contact-enquiry">Healthcare Ethics</a></li>
+            <li><a href="contact.html?subject=Patient%20Safety#contact-enquiry">Patient Safety</a></li>
+          </ul>
+        </article>
+        <article id="psychology" data-services="research dissertation assignments writing">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 22v-4H4v-5H2l3-5a8 8 0 1 1 13 8v6M10 9a3 3 0 1 1 6 0c0 2-2 2-2 4h-2c0-2-2-2-2-4zm2 7h2"/></svg>
+              <span>07</span>
+            </div>
+            <h3>Psychology &amp; Social Sciences</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Psychology#contact-enquiry">Psychology</a></li>
+            <li><a href="contact.html?subject=Counselling#contact-enquiry">Counselling</a></li>
+            <li><a href="contact.html?subject=Sociology#contact-enquiry">Sociology</a></li>
+            <li><a href="contact.html?subject=Social%20Work#contact-enquiry">Social Work</a></li>
+            <li><a href="contact.html?subject=Human%20Behaviour#contact-enquiry">Human Behaviour</a></li>
+            <li><a href="contact.html?subject=Research%20Methods#contact-enquiry">Research Methods</a></li>
+            <li><a href="contact.html?subject=Criminology#contact-enquiry">Criminology</a></li>
+          </ul>
+        </article>
+        <article id="law" data-services="assignments research originality writing">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v19m-6 0h12M3 6l9-2 9 2M5 6l-4 9h8zM19 6l-4 9h8z"/></svg>
+              <span>08</span>
+            </div>
+            <h3>Law &amp; Legal Studies</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Business%20Law#contact-enquiry">Business Law</a></li>
+            <li><a href="contact.html?subject=Contract%20Law#contact-enquiry">Contract Law</a></li>
+            <li><a href="contact.html?subject=Corporate%20Law#contact-enquiry">Corporate Law</a></li>
+            <li><a href="contact.html?subject=Criminal%20Law#contact-enquiry">Criminal Law</a></li>
+            <li><a href="contact.html?subject=International%20Law#contact-enquiry">International Law</a></li>
+            <li><a href="contact.html?subject=Employment%20Law#contact-enquiry">Employment Law</a></li>
+            <li><a href="contact.html?subject=Legal%20Research#contact-enquiry">Legal Research</a></li>
+          </ul>
+        </article>
+        <article id="mathematics" data-services="tutoring exam research skills">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM6 8h4M8 6v4M14 8h4M6 14l4 4m0-4-4 4m8-3h4m-4 3h4"/></svg>
+              <span>09</span>
+            </div>
+            <h3>Mathematics &amp; Statistics</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Applied%20Mathematics#contact-enquiry">Applied Mathematics</a></li>
+            <li><a href="contact.html?subject=Business%20Mathematics#contact-enquiry">Business Mathematics</a></li>
+            <li><a href="contact.html?subject=Statistics#contact-enquiry">Statistics</a></li>
+            <li><a href="contact.html?subject=Probability#contact-enquiry">Probability</a></li>
+            <li><a href="contact.html?subject=Quantitative%20Methods#contact-enquiry">Quantitative Methods</a></li>
+            <li><a href="contact.html?subject=Operations%20Research#contact-enquiry">Operations Research</a></li>
+          </ul>
+        </article>
+        <article id="economics" data-services="tutoring exam research dissertation">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6zM3 21h18M5 18h14M6 12v6m6-6v6m6-6v6"/></svg>
+              <span>10</span>
+            </div>
+            <h3>Economics</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Microeconomics#contact-enquiry">Microeconomics</a></li>
+            <li><a href="contact.html?subject=Macroeconomics#contact-enquiry">Macroeconomics</a></li>
+            <li><a href="contact.html?subject=Econometrics#contact-enquiry">Econometrics</a></li>
+            <li><a href="contact.html?subject=International%20Economics#contact-enquiry">International Economics</a></li>
+            <li><a href="contact.html?subject=Development%20Economics#contact-enquiry">Development Economics</a></li>
+            <li><a href="contact.html?subject=Behavioural%20Economics#contact-enquiry">Behavioural Economics</a></li>
+          </ul>
+        </article>
+        <article id="hospitality" data-services="assignments presentations research skills">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 18h20M4 21h16M3 18a9 9 0 0 1 18 0M12 9V5M10 5h4M7 15q1-3 4-3"/></svg>
+              <span>11</span>
+            </div>
+            <h3>Hospitality &amp; Tourism</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Hotel%20Management#contact-enquiry">Hotel Management</a></li>
+            <li><a href="contact.html?subject=Tourism%20Management#contact-enquiry">Tourism Management</a></li>
+            <li><a href="contact.html?subject=Event%20Management#contact-enquiry">Event Management</a></li>
+            <li><a href="contact.html?subject=Hospitality%20Operations#contact-enquiry">Hospitality Operations</a></li>
+            <li><a href="contact.html?subject=Customer%20Experience#contact-enquiry">Customer Experience</a></li>
+            <li><a href="contact.html?subject=Travel%20Management#contact-enquiry">Travel Management</a></li>
+          </ul>
+        </article>
+        <article id="sciences" data-services="tutoring research dissertation presentations">
+          <div class="field-banner">
+            <div class="field-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h8M10 3v7l-7 10q0 1 2 1h14q2 0 2-1l-7-10V3M7 15h10M11 18h1"/></svg>
+              <span>12</span>
+            </div>
+            <h3>Natural &amp; Applied Sciences</h3>
+          </div>
+          <ul>
+            <li><a href="contact.html?subject=Biology#contact-enquiry">Biology</a></li>
+            <li><a href="contact.html?subject=Chemistry#contact-enquiry">Chemistry</a></li>
+            <li><a href="contact.html?subject=Physics#contact-enquiry">Physics</a></li>
+            <li><a href="contact.html?subject=Environmental%20Science#contact-enquiry">Environmental Science</a></li>
+            <li><a href="contact.html?subject=Biotechnology#contact-enquiry">Biotechnology</a></li>
+            <li><a href="contact.html?subject=Food%20Science#contact-enquiry">Food Science</a></li>
+            <li><a href="contact.html?subject=Applied%20Sciences#contact-enquiry">Applied Sciences</a></li>
+          </ul>
+        </article>
+      </div>
+      <div class="subject-missing">
+        <div><h2>Can’t find your subject?</h2><p>Tell us what you’re studying and we’ll check whether we can help.</p></div>
+        <a class="button button-primary" href="contact.html#contact-enquiry">Ask about a subject →</a>
+      </div>
+    </section>
+    <dialog id="subject-results" aria-labelledby="topic-name">
+      <form method="dialog"><button aria-label="Close subject details" autofocus>×</button></form>
+      <p class="kicker" id="field-name"></p>
+      <h2 id="topic-name"></h2>
+      <p>Suggested services</p>
+      <div id="service-results">
+        <a data-service="assignments" href="services.html#assignments">Assignments &amp; Coursework <span aria-hidden="true">→</span></a>
+        <a data-service="dissertation" href="services.html#dissertation">Dissertation &amp; Thesis <span aria-hidden="true">→</span></a>
+        <a data-service="research" href="services.html#research">Research &amp; Methodology <span aria-hidden="true">→</span></a>
+        <a data-service="tutoring" href="services.html#tutoring">Online Tutoring <span aria-hidden="true">→</span></a>
+        <a data-service="exam" href="services.html#exam">Exam &amp; Study Preparation <span aria-hidden="true">→</span></a>
+        <a data-service="writing" href="services.html#writing">Proofreading &amp; Academic Editing <span aria-hidden="true">→</span></a>
+        <a data-service="originality" href="services.html#originality">Plagiarism &amp; Originality Review <span aria-hidden="true">→</span></a>
+        <a data-service="ai" href="services.html#ai">AI Literacy &amp; Writing Review <span aria-hidden="true">→</span></a>
+        <a data-service="presentations" href="services.html#presentations">Presentations &amp; Reports <span aria-hidden="true">→</span></a>
+        <a data-service="skills" href="services.html#skills">Academic Skills Development <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="button button-primary" id="topic-enquiry" href="contact.html">Enquire about this subject</a>
+      <a class="all-services" href="services.html">View all services</a>
+    </dialog>
   </main>
   <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener"><img class="app-icon" src="assets/instagram.svg" alt="" width="22" height="22">Instagram</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/linkedin.svg" alt="" width="22" height="22">LinkedIn</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/telegram.svg" alt="" width="22" height="22">Telegram</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
 </body>

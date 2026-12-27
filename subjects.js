@@ -1,54 +1,73 @@
-const searchInput = document.querySelector('#subject-search');
-const searchStatus = document.querySelector('#search-status');
-const subjectButtons = [...document.querySelectorAll('.subject-buttons button')];
-const disciplineDetails = [...document.querySelectorAll('.discipline-list details')];
-const results = document.querySelector('#subject-results');
-const serviceResults = document.querySelector('#service-results');
+const search = document.querySelector('#subject-search');
+const statusText = document.querySelector('#search-status');
+const clearSearch = document.querySelector('#clear-search');
+const suggestions = document.querySelector('.suggestions');
+const fields = [...document.querySelectorAll('.field-list article')];
+const dialog = document.querySelector('#subject-results');
+const serviceLinks = [...dialog.querySelectorAll('[data-service]')];
 
-const heading = results.querySelector('h2');
-const hint = results.querySelector('p');
-const defaultHeading = heading.textContent;
-const defaultHint = hint.textContent;
+const aliases = new Map([
+  ['ai', 'artificial intelligence'], ['cs', 'computer science'],
+  ['it', 'computer science'], ['math', 'mathematics'], ['maths', 'mathematics'],
+  ['stats', 'statistics'], ['seo', 'seo'], ['search engine optimisation', 'seo'],
+  ['search engine optimization', 'seo'], ['hr', 'organisational behaviour']
+]);
 
-function showServices(button) {
-  subjectButtons.forEach(item => item.classList.toggle('selected', item === button));
-  const keys = new Set(button ? button.dataset.services.split(',') : []);
-  if (keys.has('dissertation')) keys.add('research');
-  if (keys.has('writing')) keys.add('originality');
-  if (keys.has('exam')) keys.add('tutoring');
-  heading.textContent = button ? 'Support for ' + button.dataset.subject : defaultHeading;
-  hint.textContent = button ? 'Select a service to explore what we can cover.' : defaultHint;
-  for (const link of serviceResults.children) {
-    link.hidden = Boolean(button) && !keys.has(link.dataset.service);
-  }
-  if (button && matchMedia('(max-width: 800px)').matches) {
-    results.scrollIntoView({ block: 'start' });
-  }
+function normalise(text) {
+  return text.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-subjectButtons.forEach((button) => {
-  button.addEventListener('click', () => showServices(button));
+function filterTopics() {
+  const input = normalise(search.value);
+  const query = aliases.get(input) || input;
+  let groups = 0;
+  let topics = 0;
+  for (const field of fields) {
+    const match = normalise(field.querySelector('h3').textContent).includes(query);
+    let visible = 0;
+    for (const row of field.querySelectorAll('li')) {
+      row.hidden = !match && !normalise(row.textContent).includes(query);
+      if (!row.hidden) visible++;
+    }
+    field.hidden = !visible;
+    if (visible) groups++;
+    topics += visible;
+  }
+  clearSearch.hidden = !search.value;
+  statusText.textContent = topics
+    ? groups + ' discipline' + (groups === 1 ? '' : 's') + ' \u00b7 ' + topics + ' topic' + (topics === 1 ? '' : 's')
+    : 'No matches. Try a broader term or ask us below.';
+}
+
+search.addEventListener('input', filterTopics);
+suggestions.hidden = false;
+suggestions.addEventListener('click', event => {
+  if (!event.target.matches('button')) return;
+  search.value = event.target.textContent;
+  filterTopics();
+  search.focus();
 });
+clearSearch.addEventListener('click', () => {
+  search.value = '';
+  filterTopics();
+  search.focus();
+});
+window.addEventListener('pageshow', filterTopics);
 
-searchInput.addEventListener('input', () => {
-  const query = searchInput.value.trim().toLowerCase();
-  showServices(null);
-  let visibleCount = 0;
-
-  subjectButtons.forEach((button) => {
-    const matches = button.dataset.subject.toLowerCase().includes(query);
-    button.classList.toggle('hidden', query && !matches);
-    if (matches) visibleCount += 1;
-  });
-
-  disciplineDetails.forEach((details) => {
-    const hasVisibleSubject = [...details.querySelectorAll('.subject-buttons button')]
-      .some((button) => !button.classList.contains('hidden'));
-    details.hidden = query && !hasVisibleSubject;
-    if (query && hasVisibleSubject) details.open = true;
-  });
-
-  searchStatus.textContent = query
-    ? `${visibleCount} subject${visibleCount === 1 ? '' : 's'} found.`
-    : 'Browse disciplines below or search for a subject.';
+document.querySelector('.field-list').addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link || !dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  const field = link.closest('article');
+  const topic = link.textContent;
+  dialog.querySelector('#field-name').textContent = field.querySelector('h3').textContent;
+  dialog.querySelector('#topic-name').textContent = topic;
+  dialog.querySelector('#topic-enquiry').href = link.href;
+  const services = field.dataset.services.split(' ');
+  for (const service of serviceLinks) {
+    service.hidden = !services.includes(service.dataset.service);
+    service.href = 'services.html?subject=' + encodeURIComponent(topic) + '#' + service.dataset.service;
+  }
+  dialog.showModal();
+  dialog.scrollTop = 0;
 });

@@ -42,6 +42,9 @@ function configureMarkets(form) {
 document.querySelectorAll('#contact-enquiry, #student-inquiry').forEach(configureMarkets);
 
 const requestedService = new URLSearchParams(location.search).get('service');
+const requestedSubject = new URLSearchParams(location.search).get('subject');
+const subjectInput = document.querySelector('#contact-enquiry input[name="subject"]');
+if (subjectInput && requestedSubject) subjectInput.value = requestedSubject.slice(0, 100);
 if (requestedService) {
   const support = document.querySelector('#contact-enquiry select[name="support"]');
   const choice = support && [...support.options].find(option => option.dataset.service === requestedService);

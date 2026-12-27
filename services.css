@@ -1,4 +1,12 @@
-.catalogue { --night: #03162c; --sun: #f1cb83; color: var(--night); background: white; }
+.catalogue {
+  --night: #03162c;
+  --sun: #f1cb83;
+  --sand: #f6ead4;
+  --bronze: #795315;
+  --line: #d9c39b;
+  color: var(--night);
+  background: #fcf8ef;
+}
 .catalogue-intro { position: relative; isolation: isolate; background: var(--night); color: white; }
 .catalogue-intro img {
   position: absolute; inset: 0 0 0 auto; width: 56%; height: 100%; object-fit: cover;
@@ -13,7 +21,7 @@
 .directory { padding-block: 32px 72px; }
 .filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: 10px; }
 .filters button {
-  background: white; border: 1px solid #d9d5cd; color: var(--night); font-weight: 600;
+  background: var(--sand); border: 1px solid var(--line); color: var(--night); font-weight: 600;
   font-size: 14px; padding: 11px 19px; border-radius: 32px;
 }
 .filters button:hover { border-color: #997333; }
@@ -42,10 +50,10 @@
   position: relative;
   margin: -54px 4% 0;
   padding: 44px clamp(20px,2.1vw,32px) 22px;
-  background: white;
-  border: 1px solid #e3ded5;
+  background: linear-gradient(135deg, #fbf2e1, var(--sand));
+  border: 1px solid var(--line);
   border-radius: 16px;
-  box-shadow: 0 12px 30px #14243d10;
+  box-shadow: 0 12px 30px #69450f12;
 }
 .offerings article:target .service-info, .service-info:focus-within { border-color: #bd934f; }
 .service-mark {
@@ -54,9 +62,9 @@
 }
 .service-mark svg {
   width: 58px; height: 58px; padding: 12px; background: var(--night); border-radius: 50%;
-  border: 3px solid white; stroke: var(--sun); stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round;
+  border: 3px solid var(--sun); stroke: var(--sun); stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round;
 }
-.service-mark span { font: 22px Georgia,serif; color: #94713a; }
+.service-mark span { font: 22px Georgia,serif; color: var(--bronze); }
 .offerings h3 { font: bold clamp(24px,2.05vw,32px)/1.2 Georgia,serif; letter-spacing: -.025em; }
 .offerings p { margin: 12px 0 20px; color: #495669; font-size: 16px; }
 .offerings details { border-top: 1px solid var(--line); }
@@ -64,7 +72,8 @@
 .offerings summary span { color: #886221; }
 .offerings details a { display: inline-block; margin: 0 14px 18px 0; color: #805816; text-decoration: underline; }
 .request { display: inline-flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 700; padding-top: 18px; }
-.request span { color: #92691d; font-size: 21px; }
+.offerings .request { color: var(--bronze); }
+.request span { font-size: 21px; }
 .request:hover { text-decoration: underline; }
 .direction { background: var(--night); color: white; text-align: center; padding: 60px 0; }
 .direction p { max-width: 580px; margin: 18px auto; }
