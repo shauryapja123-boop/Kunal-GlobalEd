@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build an assignment plan and explore free writing, research and revision guides with downloadable templates.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Academic Writing Resources | Kunal GlobalEd">
+  <meta property="og:description" content="Free academic writing guides, a writing planner and downloadable templates.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14243d">
+  <title>Academic Writing Resources | Kunal GlobalEd</title>
+  <link rel="icon" type="image/jpeg" href="assets/kge-logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="resources.css">
+  <script src="script.js" defer></script>
+  <script src="resources.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html#home" aria-label="Kunal GlobalEd home">
+        <img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo">
+        <span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span>
+      </a>
+      <button id="menu" aria-controls="nav" class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="subjects.html">Subjects</a>
+        <a aria-current="page" href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+  <main class="resources">
+    <section class="desk">
+      <div class="wrap">
+        <div class="desk-copy">
+          <p class="kicker">Academic writing resources</p>
+          <h1>Your free academic<br><em>writing kit.</em></h1>
+          <p>Bring your assignment brief. Use our templates to plan your argument, compare sources and check your draft. See how a KGE advisor would review a paragraph.</p>
+          <a class="button button-primary" download href="assets/KGE-writing-kit.zip">Download all 4 files (ZIP) &darr;</a>
+          <a class="review-link" href="contact.html?service=writing#contact-enquiry">Ask about feedback on my draft &rarr;</a>
+        </div>
+        <article class="planner sample">
+          <p class="planner-tag">Sample draft review &nbsp; / &nbsp; Fictional example</p>
+          <h2>What would we flag?</h2>
+          <blockquote>&ldquo;Library visits rose by 20%, <mark>proving that students achieved higher grades.</mark>&rdquo;</blockquote>
+          <h3>Advisor feedback</h3>
+          <p>The figure measures visits. What evidence would you need to make a claim about grades?</p>
+          <a download href="assets/KGE-feedback-example.docx">See the revision (Word) &darr;</a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap kit" aria-labelledby="kit-title">
+      <h2 id="kit-title">Choose a resource</h2>
+      <p>Download individual files without signing in. The Word documents are editable, and the CSV worksheets open in Excel or Google Sheets.</p>
+      <div class="kit-files">
+        <a download href="assets/KGE-essay-planner.docx"><small>01 &nbsp; / &nbsp; WORD</small><h3>Essay outline</h3><p>Plan your argument and map each paragraph to evidence.</p><strong>Download template &darr;</strong></a>
+        <a download href="assets/source-comparison.csv"><small>02 &nbsp; / &nbsp; CSV</small><h3>Source matrix</h3><p>Compare findings, research methods and limitations side by side.</p><strong>Download worksheet &darr;</strong></a>
+        <a download href="assets/KGE-feedback-example.docx"><small>03 &nbsp; / &nbsp; WORD</small><h3>Sample draft review</h3><p>See the original sentence, advisor notes and a revised version.</p><strong>Download sample &darr;</strong></a>
+        <a download href="assets/revision-log.csv"><small>04 &nbsp; / &nbsp; CSV</small><h3>Draft checklist</h3><p>Track nine checks for your argument, citations and final formatting.</p><strong>Download checklist &darr;</strong></a>
+      </div>
+    </section>
+    <div class="wrap planner-row">
+        <section class="planner" aria-labelledby="planner-title">
+          <p class="planner-tag"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M9 15l2 2 4-4"/></svg> Writing tool</p>
+          <h2 id="planner-title">Writing planner</h2>
+          <p>Choose a due date to split your time between research, drafting and review.</p>
+          <form id="planner" hidden>
+            <label for="due">Due date</label>
+            <div class="date-row">
+              <input type="date" id="due" required>
+              <button class="button" type="submit">Create plan →</button>
+            </div>
+          </form>
+          <noscript>Enable JavaScript to build a dated plan. The six guides below work without it.</noscript>
+          <div id="schedule" aria-live="polite"></div>
+          <button type="button" id="save-plan" hidden>Download plan (.txt) ↓</button>
+        </section>
+      <section class="draft-support">
+        <h2>Want a second opinion?</h2>
+        <p>Tell us your deadline and one question about your draft. We can discuss your argument, use of evidence or academic style.</p>
+        <p>We?ll confirm the fee and timing before you decide. You make the revisions and keep ownership of your work.</p>
+        <a class="button button-primary" href="contact.html?service=writing#contact-enquiry">Discuss my draft &rarr;</a>
+      </section>
+    </div>
+    <section class="wrap library-grid" id="guides" aria-labelledby="guide-title">
+      <div class="guide-header">
+        <h2 id="guide-title">Writing guides</h2>
+        <div class="topics" role="group" aria-label="Filter resources" hidden>
+          <button aria-pressed="true">All</button>
+          <button aria-pressed="false">Writing</button>
+          <button aria-pressed="false">Research</button>
+          <button aria-pressed="false">Review</button>
+        </div>
+      </div>
+      <div class="guides">
+        <article data-category="Writing">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"/></svg>
+            Writing
+          </div>
+          <h3>Read an assignment brief</h3>
+          <p>Turn a broad question into a plan for your first draft.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Circle the action verb. “Compare” calls for common criteria, while “evaluate” asks for a judgement backed by evidence.</li>
+                <li>Underline the limits. Note the population, location, time period, word count and required sources.</li>
+                <li>Turn each marking criterion into a question. Write the section of your outline that will answer it.</li></ol>
+            <p><strong>Example</strong> For “Evaluate two pricing strategies for a new café”, compare costs, customer demand and risk. Finish by explaining which strategy fits that café and why.</p>
+          </details>
+        </article>
+        <article data-category="Research">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6v15"/></svg>
+            Research
+          </div>
+          <h3>Build a literature matrix</h3>
+          <p>Compare sources by question, method and finding.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Write your research question at the top of your notes. Give each source a short identifier.</li>
+                <li>Record the method, sample, main finding and one limitation. Save the page number while the source is open.</li>
+                <li>Group the rows by theme. If two papers disagree, check whether they measured the same thing.</li></ol>
+            <p><strong>Example</strong> A survey about student confidence and a test of exam performance measure different outcomes. Explain that distinction before comparing the results.</p>
+          </details>
+          <a download href="assets/source-comparison.csv">Download source matrix <small>CSV ↓</small></a>
+        </article>
+        <article data-category="Writing">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zm10-10 4 4M14 21h7"/></svg>
+            Writing
+          </div>
+          <h3>Strengthen a paragraph</h3>
+          <p>Connect your evidence to the point you want to make.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Write the main claim in one sentence. Ask what evidence a sceptical reader would need.</li>
+                <li>Introduce a relevant example or finding and cite the source. Keep direct quotations clearly marked.</li>
+                <li>Explain how the evidence supports your claim, then state what the evidence cannot establish.</li></ol>
+            <p><strong>Example</strong> If library visits rose after hours were extended, consider whether exam season also affected attendance before attributing the rise to longer hours.</p>
+          </details>
+        </article>
+        <article data-category="Research">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10M9 2h6v4H9zM6 4H4v18h16V4h-2M8 14l3 3 5-6"/></svg>
+            Research
+          </div>
+          <h3>Check your references</h3>
+          <p>Catch missing citations before you submit.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Check the citation style and edition specified in your module handbook. Open your university’s examples for each source type.</li>
+                <li>Match each in-text citation to its reference entry where the style requires one. Compare author spellings, dates and page details.</li>
+                <li>Open each DOI or link and verify the title and authors against the original. Remove references you cannot verify.</li></ol>
+            <p><strong>Example</strong> If a citation generator uses the website name as the author, check the article byline and your course guidance before keeping it.</p>
+          </details>
+        </article>
+        <article data-category="Review">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M9 15l2 2 4-4"/></svg>
+            Review
+          </div>
+          <h3>Revise your draft</h3>
+          <p>Check whether each paragraph moves your argument forward.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Summarise each paragraph in one sentence. Read those sentences together to see whether the argument develops in a logical order.</li>
+                <li>Mark repeated points and unsupported claims. Merge overlapping paragraphs and explain how each source supports your argument.</li>
+                <li>Compare your conclusion with the original question. Then proofread for unclear wording, citation errors and formatting.</li></ol>
+            <p><strong>Example</strong> If two paragraphs both say remote work saves time, combine the evidence in one. Use the next paragraph to examine whether the time saved affects productivity.</p>
+          </details>
+          <a download href="assets/revision-log.csv">Download draft checklist <small>CSV ↓</small></a>
+        </article>
+        <article data-category="Review">
+          <div class="guide-label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 21 6v5q0 8-9 11-9-3-9-11V6zM8 12l3 3 5-6"/></svg>
+            Review
+          </div>
+          <h3>Review AI use in your writing</h3>
+          <p>Check your draft against course rules and document any permitted AI assistance.</p>
+          <details>
+            <summary>Read the guide <span aria-hidden="true">+</span></summary>
+            <ol><li>Read the assessment rules before using a tool. If the permitted uses are unclear, ask your lecturer first.</li>
+                <li>If allowed, record the tool, date, purpose and how you used its output. Keep private information and restricted course material out of prompts.</li>
+                <li>Verify claims against original sources and follow your institution’s disclosure requirements. Keep your drafts and notes.</li></ol>
+            <p><strong>Example</strong> If brainstorming is permitted, record which prompts you used, which ideas you rejected and how you developed your own argument.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section class="next-step">
+      <div class="wrap">
+        <h2>Have a question about your brief?</h2>
+        <p>Tell us your subject and which part you’re finding difficult.</p>
+        <a class="button button-primary" href="contact.html#contact-enquiry">Ask an advisor →</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/kge-logo.jpeg" alt="Kunal GlobalEd logo"><span class="brand-name">Kunal GlobalEd<small>Beyond Learning. Beyond Limits.</small></span></a><div class="footer-links"><a href="https://www.instagram.com/kunalglobal.ed" target="_blank" rel="noopener"><img class="app-icon" src="assets/instagram.svg" alt="" width="22" height="22">Instagram</a><a href="https://www.linkedin.com/in/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/linkedin.svg" alt="" width="22" height="22">LinkedIn</a><a href="https://t.me/KunalGlobalEd" target="_blank" rel="noopener"><img class="app-icon" src="assets/telegram.svg" alt="" width="22" height="22">Telegram</a></div><p>© <span id="year"></span> Kunal GlobalEd.</p></div></footer>
+</body>
+</html>
