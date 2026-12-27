@@ -10,7 +10,9 @@ const aliases = new Map([
   ['ai', 'artificial intelligence'], ['cs', 'computer science'],
   ['it', 'computer science'], ['math', 'mathematics'], ['maths', 'mathematics'],
   ['stats', 'statistics'], ['seo', 'seo'], ['search engine optimisation', 'seo'],
-  ['search engine optimization', 'seo'], ['hr', 'organisational behaviour']
+  ['search engine optimization', 'seo'], ['hr', 'human resource management'],
+  ['hrm', 'human resource management'], ['ml', 'machine learning'],
+  ['dsa', 'data structures and algorithms'], ['scm', 'supply chain management']
 ]);
 
 function normalise(text) {
@@ -42,6 +44,11 @@ function filterTopics() {
 search.addEventListener('input', filterTopics);
 suggestions.hidden = false;
 suggestions.addEventListener('click', event => {
+  if (event.target.matches('a')) {
+    search.value = '';
+    filterTopics();
+    return;
+  }
   if (!event.target.matches('button')) return;
   search.value = event.target.textContent;
   filterTopics();
