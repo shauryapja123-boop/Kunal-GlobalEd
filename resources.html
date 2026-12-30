@@ -47,7 +47,7 @@
         <a href="#references">Referencing</a>
         <a href="#literature">Research</a>
         <a href="subjects.html">Subjects</a>
-        <a href="#kit-title">Templates</a>
+        <a download href="assets/KGE-writing-kit.zip" aria-label="Download templates (ZIP)">Templates</a>
         <a href="#ai-review">Integrity &amp; AI</a>
         <a href="#international">International Students</a>
       </div>
@@ -58,16 +58,41 @@
         <p class="edition">Featured story</p>
         <h2>The Art of<br> Academic Writing</h2>
         <p class="intro">Follow a paragraph from first draft to final edit and see how evidence can sharpen your argument.</p>
-        <a class="button button-primary" href="#feature">Read the feature &rarr;</a>
+        <div class="story-meta">
+          <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6v15"/></svg>Academic Writing</span>
+          <time datetime="PT8M"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>8 min read</time>
+        </div>
+        <a class="button button-primary" href="#feature">Read the Feature &rarr;</a>
       </div>
     </section>
     <section class="wrap picks">
       <p class="edition">The latest edit</p>
-      <h2>Editor’s Picks</h2>
+      <div class="picks-heading">
+        <h2>Editor’s Picks</h2>
+        <p>Handpicked resources, practical guides and fresh perspectives for university students.</p>
+      </div>
       <div class="pick-grid">
-        <a href="#exam-writing"><img loading="lazy" src="assets/service-writing.jpg" alt=""><small>Study &amp; exams</small><h3>Planning a Timed Essay</h3><p>Divide your exam time between planning, writing and checking your answer.</p></a>
-        <a href="#literature"><img loading="lazy" src="assets/service-thesis.jpg" alt=""><small>Research</small><h3>Understanding the Literature Review</h3><p>Compare findings instead of listing papers one by one.</p></a>
-        <a href="#international"><img loading="lazy" src="assets/campus.jpg" alt=""><small>International students</small><h3>Writing at University Abroad</h3><p>Get to know the writing conventions of a new course.</p></a>
+        <a href="#exam-writing">
+          <img loading="lazy" src="assets/service-writing.jpg" alt="">
+          <small>Study &amp; exams</small>
+          <h3>Planning a Timed Essay</h3>
+          <p>Divide your exam time between planning, writing and checking your answer.</p>
+          <span class="pick-footer"><time datetime="PT6M"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>6 min read</time><span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a href="#literature">
+          <img loading="lazy" src="assets/service-thesis.jpg" alt="">
+          <small>Research</small>
+          <h3>Understanding the Literature Review</h3>
+          <p>Compare findings instead of listing papers one by one.</p>
+          <span class="pick-footer"><time datetime="PT9M"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>9 min read</time><span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a href="#international">
+          <img loading="lazy" src="assets/campus.jpg" alt="">
+          <small>International students</small>
+          <h3>Writing at University Abroad</h3>
+          <p>Get to know the writing conventions of a new course.</p>
+          <span class="pick-footer"><time datetime="PT7M"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>7 min read</time><span aria-hidden="true">&rarr;</span></span>
+        </a>
       </div>
     </section>
     <section class="collections" id="collections">
@@ -105,10 +130,10 @@
           <p>Explore 12 academic disciplines.</p>
           <span class="go" aria-hidden="true">→</span>
         </a>
-        <a href="#kit-title">
+        <a download href="assets/KGE-writing-kit.zip">
           <span class="print-number">06</span>
           <h3>Templates &amp; Downloads</h3>
-          <p>Editable outlines and checklists.</p>
+          <p>Download all four files (ZIP).</p>
           <span class="go" aria-hidden="true">→</span>
         </a>
         <a href="#ai-review">
@@ -157,144 +182,104 @@
       <p>Choose one sentence containing “proves”, “causes” or “always”. Check the original source. What did the researchers measure? Rewrite the sentence so the strength of the claim matches their evidence. Then add a sentence explaining why the finding matters to your argument.</p>
       <a href="#paragraph">Open the paragraph guide →</a>
     </details>
-    <section class="wrap kit" aria-labelledby="kit-title">
-      <h2 id="kit-title">Templates &amp; Downloads</h2>
-      <p>Download individual files without signing in. The Word documents are editable, and the CSV worksheets open in Excel or Google Sheets.</p>
-      <a class="button button-primary" download href="assets/KGE-writing-kit.zip">Download all 4 files (ZIP) &darr;</a>
-      <div class="kit-files">
-        <a download href="assets/KGE-essay-planner.docx"><small>01 &nbsp; / &nbsp; WORD</small><h3>Essay outline</h3><p>Plan your argument and map each paragraph to evidence.</p><strong>Download template &darr;</strong></a>
-        <a download href="assets/source-comparison.csv"><small>02 &nbsp; / &nbsp; CSV</small><h3>Source matrix</h3><p>Compare findings, research methods and limitations side by side.</p><strong>Download worksheet &darr;</strong></a>
-        <a download href="assets/KGE-feedback-example.docx"><small>03 &nbsp; / &nbsp; WORD</small><h3>Sample draft review</h3><p>See the original sentence, advisor notes and a revised version.</p><strong>Download sample &darr;</strong></a>
-        <a download href="assets/revision-log.csv"><small>04 &nbsp; / &nbsp; CSV</small><h3>Draft checklist</h3><p>Track nine checks for your argument, citations and final formatting.</p><strong>Download checklist &darr;</strong></a>
+    <article class="wrap resource-article" id="brief">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"/></svg>
+        Writing
       </div>
-    </section>
-    <section class="wrap library-grid" id="guides" aria-labelledby="guide-title">
-      <div class="guide-header">
-        <h2 id="guide-title">Writing guides</h2>
-        <div class="topics" role="group" aria-label="Filter resources" hidden>
-          <button aria-pressed="true">All</button>
-          <button aria-pressed="false">Writing</button>
-          <button aria-pressed="false">Research</button>
-          <button aria-pressed="false">Review</button>
-        </div>
+      <h2>Read an assignment brief</h2>
+      <p>Turn a broad question into a plan for your first draft.</p>
+
+      <ol><li>Circle the action verb. “Compare” calls for common criteria, while “evaluate” asks for a judgement backed by evidence.</li>
+            <li>Underline the limits. Note the population, location, time period, word count and required sources.</li>
+            <li>Turn each marking criterion into a question. Write the section of your outline that will answer it.</li></ol>
+        <p><strong>Example</strong> For “Evaluate two pricing strategies for a new café”, compare costs, customer demand and risk. Finish by explaining which strategy fits that café and why.</p>
+    </article>
+    <article class="wrap resource-article" id="literature">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6v15"/></svg>
+        Research
       </div>
-      <div class="guides">
-        <article data-category="Writing" id="brief">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"/></svg>
-            Writing
-          </div>
-          <h3>Read an assignment brief</h3>
-          <p>Turn a broad question into a plan for your first draft.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Circle the action verb. “Compare” calls for common criteria, while “evaluate” asks for a judgement backed by evidence.</li>
-                <li>Underline the limits. Note the population, location, time period, word count and required sources.</li>
-                <li>Turn each marking criterion into a question. Write the section of your outline that will answer it.</li></ol>
-            <p><strong>Example</strong> For “Evaluate two pricing strategies for a new café”, compare costs, customer demand and risk. Finish by explaining which strategy fits that café and why.</p>
-          </details>
-        </article>
-        <article data-category="Research" id="literature">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6v15"/></svg>
-            Research
-          </div>
-          <h3>Build a literature matrix</h3>
-          <p>Compare sources by question, method and finding.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Write your research question at the top of your notes. Give each source a short identifier.</li>
-                <li>Record the method, sample, main finding and one limitation. Save the page number while the source is open.</li>
-                <li>Group the rows by theme. If two papers disagree, check whether they measured the same thing.</li></ol>
-            <p><strong>Example</strong> A survey about student confidence and a test of exam performance measure different outcomes. Explain that distinction before comparing the results.</p>
-          </details>
-          <a download href="assets/source-comparison.csv">Download source matrix <small>CSV ↓</small></a>
-        </article>
-        <article data-category="Writing" id="paragraph">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zm10-10 4 4M14 21h7"/></svg>
-            Writing
-          </div>
-          <h3>Strengthen a paragraph</h3>
-          <p>Connect your evidence to the point you want to make.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Write the main claim in one sentence. Ask what evidence a sceptical reader would need.</li>
-                <li>Introduce a relevant example or finding and cite the source. Keep direct quotations clearly marked.</li>
-                <li>Explain how the evidence supports your claim, then state what the evidence cannot establish.</li></ol>
-            <p><strong>Example</strong> If library visits rose after hours were extended, consider whether exam season also affected attendance before attributing the rise to longer hours.</p>
-          </details>
-        </article>
-        <article data-category="Research" id="references">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10M9 2h6v4H9zM6 4H4v18h16V4h-2M8 14l3 3 5-6"/></svg>
-            Research
-          </div>
-          <h3>Check your references</h3>
-          <p>Catch missing citations before you submit.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Check the citation style and edition specified in your module handbook. Open your university’s examples for each source type.</li>
-                <li>Match each in-text citation to its reference entry where the style requires one. Compare author spellings, dates and page details.</li>
-                <li>Open each DOI or link and verify the title and authors against the original. Remove references you cannot verify.</li></ol>
-            <p><strong>Example</strong> If a citation generator uses the website name as the author, check the article byline and your course guidance before keeping it.</p>
-          </details>
-        </article>
-        <article data-category="Review" id="revision">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M9 15l2 2 4-4"/></svg>
-            Review
-          </div>
-          <h3>Revise your draft</h3>
-          <p>Check whether each paragraph moves your argument forward.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Summarise each paragraph in one sentence. Read those sentences together to see whether the argument develops in a logical order.</li>
-                <li>Mark repeated points and unsupported claims. Merge overlapping paragraphs and explain how each source supports your argument.</li>
-                <li>Compare your conclusion with the original question. Then proofread for unclear wording, citation errors and formatting.</li></ol>
-            <p><strong>Example</strong> If two paragraphs both say remote work saves time, combine the evidence in one. Use the next paragraph to examine whether the time saved affects productivity.</p>
-          </details>
-          <a download href="assets/revision-log.csv">Download draft checklist <small>CSV ↓</small></a>
-        </article>
-        <article data-category="Review" id="ai-review">
-          <div class="guide-label">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 21 6v5q0 8-9 11-9-3-9-11V6zM8 12l3 3 5-6"/></svg>
-            Review
-          </div>
-          <h3>Review AI use in your writing</h3>
-          <p>Check your draft against course rules and document any permitted AI assistance.</p>
-          <details>
-            <summary>Read the guide <span aria-hidden="true">+</span></summary>
-            <ol><li>Read the assessment rules before using a tool. If the permitted uses are unclear, ask your lecturer first.</li>
-                <li>If allowed, record the tool, date, purpose and how you used its output. Keep private information and restricted course material out of prompts.</li>
-                <li>Verify claims against original sources and follow your institution’s disclosure requirements. Keep your drafts and notes.</li></ol>
-            <p><strong>Example</strong> If brainstorming is permitted, record which prompts you used, which ideas you rejected and how you developed your own argument.</p>
-          </details>
-        </article>
-        <article data-category="Writing" id="exam-writing">
-          <div class="guide-label">Study &amp; exams</div>
-          <h3>Plan a timed essay</h3>
-          <p>Practise organising evidence under a time limit.</p>
-          <details>
-            <summary>Read the guide <span>+</span></summary>
-            <ol><li>Use a permitted practice question. Circle the command word and list the issues you must address.</li>
-            <li>For a 40-minute practice essay, try five minutes for an outline, thirty for writing and five for checking. Adjust after your first attempt.</li>
-            <li>Compare your answer with the marking criteria. Identify one missing explanation and rewrite that paragraph without the timer.</li></ol>
-          </details>
-        </article>
-        <article data-category="Writing" id="international">
-          <div class="guide-label">International students</div>
-          <h3>Writing at university abroad</h3>
-          <p>Find out what your new course expects before you start drafting.</p>
-          <details>
-            <summary>Read the guide <span>+</span></summary>
-            <ol><li>Check your module handbook for the required format, citation style and rules on collaboration and language tools.</li>
-            <li>Read an approved sample from your department. Mark where the writer states a position, introduces a source and explains its relevance.</li>
-            <li>Take one specific question to your lecturer. For example, ask whether a reflective report should use first person and how much space to give personal experience.</li></ol>
-          </details>
-        </article>
+      <h2>Build a literature matrix</h2>
+      <p>Compare sources by question, method and finding.</p>
+
+      <ol><li>Write your research question at the top of your notes. Give each source a short identifier.</li>
+            <li>Record the method, sample, main finding and one limitation. Save the page number while the source is open.</li>
+            <li>Group the rows by theme. If two papers disagree, check whether they measured the same thing.</li></ol>
+        <p><strong>Example</strong> A survey about student confidence and a test of exam performance measure different outcomes. Explain that distinction before comparing the results.</p>
+      <a download href="assets/source-comparison.csv">Download source matrix <small>CSV ↓</small></a>
+    </article>
+    <article class="wrap resource-article" id="paragraph">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 17 3l4 4L8 20l-5 1zm10-10 4 4M14 21h7"/></svg>
+        Writing
       </div>
-    </section>
+      <h2>Strengthen a paragraph</h2>
+      <p>Connect your evidence to the point you want to make.</p>
+
+      <ol><li>Write the main claim in one sentence. Ask what evidence a sceptical reader would need.</li>
+            <li>Introduce a relevant example or finding and cite the source. Keep direct quotations clearly marked.</li>
+            <li>Explain how the evidence supports your claim, then state what the evidence cannot establish.</li></ol>
+        <p><strong>Example</strong> If library visits rose after hours were extended, consider whether exam season also affected attendance before attributing the rise to longer hours.</p>
+    </article>
+    <article class="wrap resource-article" id="references">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4h10M9 2h6v4H9zM6 4H4v18h16V4h-2M8 14l3 3 5-6"/></svg>
+        Research
+      </div>
+      <h2>Check your references</h2>
+      <p>Catch missing citations before you submit.</p>
+
+      <ol><li>Check the citation style and edition specified in your module handbook. Open your university’s examples for each source type.</li>
+            <li>Match each in-text citation to its reference entry where the style requires one. Compare author spellings, dates and page details.</li>
+            <li>Open each DOI or link and verify the title and authors against the original. Remove references you cannot verify.</li></ol>
+        <p><strong>Example</strong> If a citation generator uses the website name as the author, check the article byline and your course guidance before keeping it.</p>
+    </article>
+    <article class="wrap resource-article" id="revision">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M9 15l2 2 4-4"/></svg>
+        Review
+      </div>
+      <h2>Revise your draft</h2>
+      <p>Check whether each paragraph moves your argument forward.</p>
+
+      <ol><li>Summarise each paragraph in one sentence. Read those sentences together to see whether the argument develops in a logical order.</li>
+            <li>Mark repeated points and unsupported claims. Merge overlapping paragraphs and explain how each source supports your argument.</li>
+            <li>Compare your conclusion with the original question. Then proofread for unclear wording, citation errors and formatting.</li></ol>
+        <p><strong>Example</strong> If two paragraphs both say remote work saves time, combine the evidence in one. Use the next paragraph to examine whether the time saved affects productivity.</p>
+      <a download href="assets/revision-log.csv">Download draft checklist <small>CSV ↓</small></a>
+    </article>
+    <article class="wrap resource-article" id="ai-review">
+      <div class="guide-label">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 21 6v5q0 8-9 11-9-3-9-11V6zM8 12l3 3 5-6"/></svg>
+        Review
+      </div>
+      <h2>Review AI use in your writing</h2>
+      <p>Check your draft against course rules and document any permitted AI assistance.</p>
+
+      <ol><li>Read the assessment rules before using a tool. If the permitted uses are unclear, ask your lecturer first.</li>
+            <li>If allowed, record the tool, date, purpose and how you used its output. Keep private information and restricted course material out of prompts.</li>
+            <li>Verify claims against original sources and follow your institution’s disclosure requirements. Keep your drafts and notes.</li></ol>
+        <p><strong>Example</strong> If brainstorming is permitted, record which prompts you used, which ideas you rejected and how you developed your own argument.</p>
+    </article>
+    <article class="wrap resource-article" id="exam-writing">
+      <div class="guide-label">Study &amp; exams</div>
+      <h2>Plan a timed essay</h2>
+      <p>Practise organising evidence under a time limit.</p>
+
+      <ol><li>Use a permitted practice question. Circle the command word and list the issues you must address.</li>
+        <li>For a 40-minute practice essay, try five minutes for an outline, thirty for writing and five for checking. Adjust after your first attempt.</li>
+        <li>Compare your answer with the marking criteria. Identify one missing explanation and rewrite that paragraph without the timer.</li></ol>
+    </article>
+    <article class="wrap resource-article" id="international">
+      <div class="guide-label">International students</div>
+      <h2>Writing at university abroad</h2>
+      <p>Find out what your new course expects before you start drafting.</p>
+
+      <ol><li>Check your module handbook for the required format, citation style and rules on collaboration and language tools.</li>
+        <li>Read an approved sample from your department. Mark where the writer states a position, introduces a source and explains its relevance.</li>
+        <li>Take one specific question to your lecturer. For example, ask whether a reflective report should use first person and how much space to give personal experience.</li></ol>
+    </article>
     <section class="next-step">
       <div class="wrap">
         <h2>Have a question about your brief?</h2>
