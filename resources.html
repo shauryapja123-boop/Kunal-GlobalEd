@@ -6,7 +6,7 @@
   <meta name="description" content="Build an assignment plan and explore free writing, research and revision guides with downloadable templates.">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="The Knowledge Edit | Student Resources | Kunal GlobalEd">
-  <meta property="og:description" content="Free academic writing guides, a writing planner and downloadable templates.">
+  <meta property="og:description" content="Free academic writing guides and downloadable templates.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#14243d">
   <title>The Knowledge Edit | Student Resources | Kunal GlobalEd</title>
@@ -35,18 +35,39 @@
     </div>
   </header>
   <main class="resources">
+    <header class="masthead">
+      <p class="publication"><span>The <em>Knowledge</em> Edit</span></p>
+      <p class="imprint">A KGE publication</p>
+      <h1>Resources</h1>
+      <p class="standfirst">Curated knowledge for a stronger academic journey.</p>
+      <div role="navigation" aria-label="Resource shortcuts" class="shortcuts">
+        <a href="#collections">All Resources</a>
+        <a href="#feature">Academic Writing</a>
+        <a href="#exam-writing">Study &amp; Exams</a>
+        <a href="#references">Referencing</a>
+        <a href="#literature">Research</a>
+        <a href="subjects.html">Subjects</a>
+        <a href="#kit-title">Templates</a>
+        <a href="#ai-review">Integrity &amp; AI</a>
+        <a href="#international">International Students</a>
+      </div>
+    </header>
     <section class="cover">
       <img src="assets/knowledge-edit.jpg" alt="" fetchpriority="high">
       <div class="wrap">
-        <p class="edition">The Knowledge Edit</p>
-        <p class="imprint">A KGE publication</p>
-        <h1>Student Resources</h1>
-        <p class="standfirst">Curated knowledge for a stronger academic journey.</p>
-        <p class="intro">Explore practical writing guides, research tools and free templates for international university students.</p>
-        <div class="cover-actions">
-          <a class="button button-primary" href="#collections">Explore Resources →</a>
-          <a class="button button-secondary" href="#kit-title">Free writing kit ↓</a>
-        </div>
+        <p class="edition">Featured story</p>
+        <h2>The Art of<br> Academic Writing</h2>
+        <p class="intro">Follow a paragraph from first draft to final edit and see how evidence can sharpen your argument.</p>
+        <a class="button button-primary" href="#feature">Read the feature &rarr;</a>
+      </div>
+    </section>
+    <section class="wrap picks">
+      <p class="edition">The latest edit</p>
+      <h2>Editor’s Picks</h2>
+      <div class="pick-grid">
+        <a href="#exam-writing"><img loading="lazy" src="assets/service-writing.jpg" alt=""><small>Study &amp; exams</small><h3>Planning a Timed Essay</h3><p>Divide your exam time between planning, writing and checking your answer.</p></a>
+        <a href="#literature"><img loading="lazy" src="assets/service-thesis.jpg" alt=""><small>Research</small><h3>Understanding the Literature Review</h3><p>Compare findings instead of listing papers one by one.</p></a>
+        <a href="#international"><img loading="lazy" src="assets/campus.jpg" alt=""><small>International students</small><h3>Writing at University Abroad</h3><p>Get to know the writing conventions of a new course.</p></a>
       </div>
     </section>
     <section class="collections" id="collections">
@@ -104,15 +125,6 @@
         </a>
       </div>
     </section>
-    <section class="wrap picks">
-      <p class="edition">The latest edit</p>
-      <h2>Editor’s Picks</h2>
-      <div class="pick-grid">
-        <a href="#feature"><img loading="lazy" src="assets/service-writing.jpg" alt=""><small>Featured story</small><h3>The Art of Academic Writing</h3><p>Follow a claim from first draft to a more precise argument.</p></a>
-        <a href="#literature"><img loading="lazy" src="assets/service-thesis.jpg" alt=""><small>Research</small><h3>Understanding the Literature Review</h3><p>Compare findings instead of listing papers one by one.</p></a>
-        <a href="#international"><img loading="lazy" src="assets/campus.jpg" alt=""><small>International students</small><h3>Writing at University Abroad</h3><p>Get to know the writing conventions of a new course.</p></a>
-      </div>
-    </section>
     <section class="desk" id="feature">
       <div class="wrap">
         <div class="desk-copy">
@@ -122,8 +134,8 @@
           <a class="button button-primary" href="#feature-text">Read the feature →</a>
           <a class="review-link" href="contact.html?service=writing#contact-enquiry">Ask about feedback on my draft →</a>
         </div>
-        <article class="planner sample">
-          <p class="planner-tag">Sample draft review &nbsp; / &nbsp; Fictional example</p>
+        <article class="sample">
+          <p class="sample-tag">Sample draft review &nbsp; / &nbsp; Fictional example</p>
           <h2>What would we flag?</h2>
           <blockquote>&ldquo;Library visits rose by 20%, <mark>proving that students achieved higher grades.</mark>&rdquo;</blockquote>
           <h3>Advisor feedback</h3>
@@ -156,29 +168,6 @@
         <a download href="assets/revision-log.csv"><small>04 &nbsp; / &nbsp; CSV</small><h3>Draft checklist</h3><p>Track nine checks for your argument, citations and final formatting.</p><strong>Download checklist &darr;</strong></a>
       </div>
     </section>
-    <div class="wrap planner-row">
-        <section class="planner" aria-labelledby="planner-title">
-          <p class="planner-tag"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M9 15l2 2 4-4"/></svg> Writing tool</p>
-          <h2 id="planner-title">Writing planner</h2>
-          <p>Choose a due date to split your time between research, drafting and review.</p>
-          <form id="planner" hidden>
-            <label for="due">Due date</label>
-            <div class="date-row">
-              <input type="date" id="due" required>
-              <button class="button" type="submit">Create plan →</button>
-            </div>
-          </form>
-          <noscript>Enable JavaScript to build a dated plan. The eight guides below work without it.</noscript>
-          <div id="schedule" aria-live="polite"></div>
-          <button type="button" id="save-plan" hidden>Download plan (.txt) ↓</button>
-        </section>
-      <section class="draft-support">
-        <h2>Want a second opinion?</h2>
-        <p>Tell us your deadline and one question about your draft. We can discuss your argument, use of evidence or academic style.</p>
-        <p>We?ll confirm the fee and timing before you decide. You make the revisions and keep ownership of your work.</p>
-        <a class="button button-primary" href="contact.html?service=writing#contact-enquiry">Discuss my draft &rarr;</a>
-      </section>
-    </div>
     <section class="wrap library-grid" id="guides" aria-labelledby="guide-title">
       <div class="guide-header">
         <h2 id="guide-title">Writing guides</h2>
